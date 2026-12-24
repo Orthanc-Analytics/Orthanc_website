@@ -54,7 +54,7 @@ Calm, precise, evidence-first. The site should feel "calm, clear, almost inevita
 
 | Don't | Do |
 |---|---|
-| "Revolutionary AI that predicts elections with 99% accuracy." | "Projects all 147 single-member constituencies from the 2022 result onto current polls." |
+| "Revolutionary AI that predicts elections with 99% accuracy." | "Shows the 2022 general election results region by region, next to current national polls." |
 | "Learn more →" | "Read how Orthanc Polis verifies its data →" |
 | "Scopri di più →" | "Esplora tutti i moduli di Orthanc Polis →" |
 | "We know every voter." | "We analyse places, not people." |

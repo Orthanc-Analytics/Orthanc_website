@@ -102,8 +102,8 @@
       "purpose": "Intelligence elettorale per le campagne nazionali e regionali.",
       "features": [
         {
-          "title": "Cruscotto dei collegi",
-          "body": "Tutti i 147 collegi uninominali, proiettati dai risultati del 2022 sui sondaggi attuali."
+          "title": "Cruscotto nazionale",
+          "body": "I risultati delle politiche 2022 regione per regione, accanto ai sondaggi nazionali attuali."
         },
         {
           "title": "Storico elettorale",
@@ -123,7 +123,7 @@
         },
         {
           "title": "Scenari",
-          "body": "Costruisci coalizioni e simula i seggi con la legge elettorale in vigore, più una simulazione della riforma «Stabilicum», indicata come non in vigore."
+          "body": "Costruisci coalizioni e simula i seggi a livello nazionale con lo «Stabilicum», la legge elettorale in vigore da ottobre 2026, e con la legge precedente."
         },
         {
           "title": "Calendario elettorale",

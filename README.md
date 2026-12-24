@@ -36,7 +36,7 @@ A missing detail is shown on the site as a bracketed placeholder, such as **[ADD
 ## Keeping the site current
 
 - **Features.** Every Orthanc Polis feature on the page is backed by the Polis code (Dashboard, Storico elettorale, Punteggi territoriali, Media Monitoring, Clima e Tendenze, Scenari, Calendario, Audit & Qualità AI). Add a feature only once it is live, and keep anything still in preview labelled as such.
-- **Figures.** The numbers (7,906 municipalities since 1946, 147 constituencies) come from the Orthanc Polis repository (Electio ingest report, `collegi-full-2022.json`). Update them when the product data changes.
+- **Figures.** The number of municipalities (7,906, since 1946) comes from the Orthanc Polis repository (Electio ingest report). Update it when the product data changes.
 - **Legal.** If you change how the site works (forms, analytics, embeds, a new host), update the privacy and cookie policies and `dates.legalUpdated` first.
 
 ## Legal stages

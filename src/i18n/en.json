@@ -102,8 +102,8 @@
       "purpose": "Electoral intelligence for national and regional campaigns.",
       "features": [
         {
-          "title": "Constituency dashboard",
-          "body": "All 147 single-member constituencies, projected from the 2022 results onto current polls."
+          "title": "National dashboard",
+          "body": "The 2022 general election results region by region, next to current national polls."
         },
         {
           "title": "Electoral history",

@@ -2,7 +2,7 @@
 // Builds the static site into dist/. No dependencies: Node 18+ only.
 //
 //   node build.mjs          build dist/
-//   node build.mjs --strict also fail while a detail (address, email provider) is still a placeholder
+//   node build.mjs --strict also fail while a founder's name is missing
 //
 // English pages are written at the site root, Italian pages under /it/.
 // A home page, one page per sector and the legal pages. Copy lives in src/i18n/{en,it}.json, who runs the site in
@@ -75,9 +75,7 @@ for (const a of LANGS) for (const b of LANGS) {
 const founders = site.company.founders ?? [];
 if (!founders.length) errors.push('company.founders is empty: the site must say who runs it');
 founders.forEach((n, i) => { if (!n) warnings.push(`company.founders[${i}] is not set: shown as a placeholder on the site`); });
-if (!site.company.address) warnings.push('company.address is not set: shown as a placeholder in the footer, privacy policy and terms');
 if (!site.company.email) errors.push('company.email is not set');
-if (!site.privacy?.emailProvider) warnings.push('privacy.emailProvider is not set: shown as a placeholder in the privacy policy');
 
 // ---------------------------------------------------------------- assets
 

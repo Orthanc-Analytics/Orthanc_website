@@ -11,11 +11,11 @@ The website of Orthanc Analytics, a project by Leonardo Cristofani and Giulio Pr
 Requires Node 18 or later.
 
 ```bash
-npm run build      # writes dist/ and lists any detail still shown as a placeholder
+npm run build      # writes dist/ and lists any missing detail
 npm run preview    # build, then serve dist/ on http://localhost:8080/
 ```
 
-`npm run build:strict` fails while the contact address or the email provider is still a placeholder. Use it as the last check before launch.
+`npm run build:strict` also fails while a founder’s name is missing.
 
 ## Where to change things
 
@@ -34,7 +34,7 @@ npm run preview    # build, then serve dist/ on http://localhost:8080/
 | Page structure | `src/pages/home.mjs`, `src/pages/sector.mjs` (shared by the four sectors) and `src/pages/legal.mjs`; shared parts in `src/layout.mjs` and `src/components.mjs` |
 | Styles / behaviour | `src/assets/css/styles.css`, `src/assets/js/main.js` |
 
-A missing detail is shown on the site as a bracketed placeholder, such as **[ADDRESS] / [INDIRIZZO]** or **[EMAIL PROVIDER] / [FORNITORE EMAIL]**, so nothing is ever invented. Set `company.address` to the street address only (for example `Via Esempio 1`): the site adds “Rome, Italy” / “Roma”. A business address, such as a coworking space or a domiciliation service, avoids publishing a home address.
+The street address and the email provider are optional. While they are not set, the site shows only “Rome, Italy” / “Roma” and “our email service provider”. Set `company.address` to the street address only (for example `Via Esempio 1`): the site adds the city. A business address avoids publishing a home address.
 
 ## Keeping the site current
 
@@ -90,7 +90,7 @@ The sector diagrams are drawn in code (`src/figures.mjs`), carry no text and are
 
 ## Pre-launch checklist
 
-- [ ] Set the contact address (`company.address`) and the email provider (`privacy.emailProvider`) in `src/config/site.json` (`npm run build:strict` passes)
+- [ ] Decide whether to publish a street address (`company.address`) and name the email provider (`privacy.emailProvider`) in `src/config/site.json`; a lawyer should confirm the privacy policy is complete without them
 - [ ] Have a lawyer or commercialista review the privacy policy, cookie policy, terms of use and accessibility statement (written for the founders as joint controllers, before incorporation)
 - [ ] Confirm the 24-month retention period for emails and the 30-day accessibility reply target
 - [ ] Confirm the planned features of each sector (`sectors.*.modules`)

@@ -112,13 +112,19 @@ export function privacyNote(c) {
   return `<p class="mailnote">${c.t('common.mailNote', { link })}</p>`;
 }
 
+// Where the founders are: the city, preceded by the street address once company.address is set.
+export function location(c) {
+  const { address } = c.site.company;
+  return `${address ? `${c.esc(address)}, ` : ''}${c.t('common.operator.city')}`;
+}
+
 // Who runs the site before incorporation (footer of every page): founders, address, email.
 export function operatorBlock(c) {
   const co = c.site.company;
   const email = `<a href="mailto:${co.email}">${c.esc(co.email)}</a>`;
   return `<div class="who">
     <p class="who__line">${c.t('common.operator.who', { founders: founderNames(c) })}</p>
-    <p class="who__addr">${c.t('common.operator.address', { address: c.ph(co.address, 'common.placeholders.address'), email })}</p>
+    <p class="who__addr">${location(c)} · ${email}</p>
     ${privacyNote(c)}
   </div>`;
 }

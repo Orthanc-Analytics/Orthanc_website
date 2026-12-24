@@ -44,12 +44,10 @@
     },
     "operator": {
       "who": "Orthanc Analytics is a project by {founders} — company in formation.",
-      "address": "Address: {address}, Rome, Italy · {email}"
+      "city": "Rome, Italy"
     },
     "placeholders": {
-      "founder": "[NAME {n}]",
-      "address": "[ADDRESS]",
-      "emailProvider": "[EMAIL PROVIDER]"
+      "founder": "[NAME {n}]"
     },
     "mailNote": "We use what you send only to reply to your request. Please do not send sensitive data. Privacy notice: {link}",
     "mailNoteLink": "how we process personal data"

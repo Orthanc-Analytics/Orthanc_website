@@ -1,5 +1,5 @@
 {
-  "_help": "Who runs the site, and how to reach them. Shown in the footer of every page and in the privacy policy and terms. A null value shows as a bracketed placeholder ([ADDRESS] / [INDIRIZZO]) and is listed as a warning by `npm run build`. See README.md.",
+  "_help": "Who runs the site, and how to reach them. Shown in the footer of every page and in the privacy policy and terms. The street address and the email provider are optional: while they are null, the site shows only the city and says \"our email service provider\". See README.md.",
   "siteUrl": "https://orthanc-analytics.github.io/Orthanc_website",
   "brandName": "Orthanc Analytics",
   "company": {

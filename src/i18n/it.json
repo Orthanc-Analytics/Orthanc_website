@@ -44,12 +44,10 @@
     },
     "operator": {
       "who": "Orthanc Analytics è un progetto di {founders} — società in costituzione.",
-      "address": "Recapito: {address}, Roma · {email}"
+      "city": "Roma"
     },
     "placeholders": {
-      "founder": "[NOME {n}]",
-      "address": "[INDIRIZZO]",
-      "emailProvider": "[FORNITORE EMAIL]"
+      "founder": "[NOME {n}]"
     },
     "mailNote": "Useremo i dati che ci invii solo per rispondere alla tua richiesta. Non inviare dati sensibili. Informativa: {link}",
     "mailNoteLink": "trattamento dei dati personali"

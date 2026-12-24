@@ -11,7 +11,7 @@
     "placeholder": "[DA COMPLETARE]",
     "breadcrumbHome": "Home",
     "breadcrumbLabel": "Percorso",
-    "ogAlt": "Orthanc Analytics: intelligence politica per l’Europa. Mappa a punti dell’Europa con l’Italia in evidenza.",
+    "ogAlt": "Orthanc Analytics: intelligence territoriale per l’Europa. Mappa a punti dell’Europa con l’Italia in evidenza.",
     "social": {
       "linkedin": "LinkedIn",
       "x": "X"
@@ -19,14 +19,17 @@
     "nav": {
       "label": "Principale",
       "menu": "Menu",
-      "close": "Chiudi"
+      "close": "Chiudi",
+      "platform": "Piattaforma"
     },
     "cta": {
       "demo": "Richiedi una demo",
-      "demoShort": "Demo"
+      "demoShort": "Demo",
+      "email": "Scrivici",
+      "emailShort": "Scrivici"
     },
     "footer": {
-      "claim": "Intelligence politica per l’Europa, fondata su dati verificabili.",
+      "claim": "Intelligence territoriale per l’Europa, fondata su dati verificabili.",
       "contactTitle": "Contatti",
       "navLabel": "Piè di pagina",
       "software": "Software",
@@ -36,46 +39,149 @@
       "terms": "Condizioni d’uso",
       "accessibility": "Dichiarazione di accessibilità",
       "noCookies": "Questo sito non usa cookie",
-      "mapData": "Dati cartografici: Natural Earth"
+      "mapData": "Dati cartografici: Natural Earth",
+      "sectors": "Settori"
     },
     "operator": {
       "who": "Orthanc Analytics è un progetto di {founders} — società in costituzione.",
-      "address": "Recapito: {address}, Roma · {email}"
+      "city": "Roma"
     },
     "placeholders": {
-      "founder": "[NOME {n}]",
-      "address": "[INDIRIZZO]",
-      "emailProvider": "[FORNITORE EMAIL]"
+      "founder": "[NOME {n}]"
     },
     "mailNote": "Useremo i dati che ci invii solo per rispondere alla tua richiesta. Non inviare dati sensibili. Informativa: {link}",
     "mailNoteLink": "trattamento dei dati personali"
   },
   "maps": {
     "europeAlt": "Mappa a punti dell’Europa.",
-    "europeCaption": "<span class=\"mono\">Fig. 01</span> Bianco: Orthanc Polis è attivo (Italia). Grigio: altri paesi europei.",
+    "europeCaption": "<span class=\"mono\">Fig. 01</span> Bianco: l’Italia, da dove partiamo. Grigio: altri paesi europei.",
     "italyAlt": "Mappa a punti dell’Italia con i 20 capoluoghi di regione."
   },
   "home": {
     "meta": {
-      "title": "Orthanc Analytics | Intelligence elettorale per l’Europa",
-      "description": "Una visione unica e verificata dell’elettorato per partiti, campagne e gruppi politici di destra in tutta Europa: Orthanc Polis, Orthanc Solo e Orthanc Logos."
+      "title": "Orthanc Analytics | Intelligence territoriale per l’Europa",
+      "description": "Orthanc riunisce luoghi, denaro, regole e lavoro sul campo in una sola mappa, con la fonte di ogni dato. In sviluppo per politica, aziende, sicurezza e difesa."
     },
     "hero": {
-      "eyebrow": "Intelligence elettorale · Attivo in Italia · Progettato per l’Europa",
-      "title": "Intelligence politica per l’Europa.",
-      "lead": "Una visione unica e verificata dell’elettorato, dalla mappa nazionale a ogni comune.",
+      "eyebrow": "In sviluppo · Prima l’Italia · Progettato per l’Europa",
+      "title": "Intelligence territoriale per l’Europa.",
+      "lead": "Orthanc riunisce luoghi, denaro, regole e lavoro sul campo in una sola mappa, e mostra la fonte di ogni dato.",
       "tickerPause": "Pausa",
       "tickerPlay": "Riproduci",
       "tickerPauseLabel": "Metti in pausa l’animazione della mappa",
       "tickerPlayLabel": "Riproduci l’animazione della mappa"
     },
-    "builtFor": {
-      "label": "Per chi",
-      "title": "Partiti, campagne e gruppi politici di destra.",
-      "audience": [
+    "sectors": {
+      "label": "Settori",
+      "title": "Un sistema, quattro settori.",
+      "lead": "Cominciamo da politica e aziende. Sicurezza e difesa vengono dopo, a partire dal 2028."
+    },
+    "platform": {
+      "label": "Piattaforma",
+      "title": "Tre moduli, un’unica base dati.",
+      "lead": "Ogni settore usa gli stessi tre moduli, configurati per il proprio lavoro. Orthanc Polis è in costruzione adesso. Orthanc Logos e Orthanc Solo vengono subito dopo.",
+      "modules": [
+        {
+          "id": "polis",
+          "name": "Orthanc Polis",
+          "tag": "In sviluppo",
+          "purpose": "Intelligence geografica",
+          "body": "Mette su una sola mappa risultati, popolazione, siti, reti e rischi, dall’intero paese al singolo comune.",
+          "link": "",
+          "mailSubject": ""
+        },
+        {
+          "id": "logos",
+          "name": "Orthanc Logos",
+          "tag": "Previsto",
+          "purpose": "Denaro, regole e attori",
+          "body": "Confronta budget e costi effettivi, segue leggi e decisioni, e collega le organizzazioni attraverso fonti documentate.",
+          "link": "Iscriviti alla lista d’attesa di Orthanc Logos",
+          "mailSubject": "Orthanc Logos: lista d’attesa"
+        },
+        {
+          "id": "solo",
+          "name": "Orthanc Solo",
+          "tag": "Previsto",
+          "purpose": "Lavoro sul campo",
+          "body": "Dà alle squadre attività, scadenze e ispezioni, e riporta sulla mappa ciò che trovano.",
+          "link": "",
+          "mailSubject": ""
+        }
+      ]
+    },
+    "principles": {
+      "label": "Principi",
+      "title": "Prove che puoi controllare.",
+      "items": [
+        {
+          "title": "Calcolati, mai inventati",
+          "body": "I numeri sono calcolati da fonti ufficiali. L’IA aiuta a cercare e riassumere documenti. Non genera mai un numero."
+        },
+        {
+          "title": "Una fonte per ogni dato",
+          "body": "Ogni dato conserva l’origine, la data e i passaggi con cui è stato elaborato."
+        },
+        {
+          "title": "Territori, non persone",
+          "body": "Analizziamo i territori con dati pubblici e aggregati. Non creiamo profili individuali."
+        },
+        {
+          "title": "I tuoi dati restano tuoi",
+          "body": "I dati dei clienti saranno ospitati nell’Unione europea e mai condivisi con altri clienti."
+        }
+      ]
+    },
+    "contact": {
+      "label": "Contatti",
+      "title": "Parla con Orthanc.",
+      "lead": "Raccontaci in quale settore lavori e che cosa vorresti vedere sulla mappa.",
+      "demo": "Richiedi una demo",
+      "demoSubject": "Richiesta demo Orthanc",
+      "demoBody": "Organizzazione:\nSettore (politica, aziende, sicurezza, difesa):\nPaese e regione:\nRuolo:\nCosa vorresti vedere nella demo?\n",
+      "email": "Scrivici",
+      "emailSubject": "Richiesta: Orthanc Analytics",
+      "fallback": "I pulsanti non aprono la tua app di posta? Scrivi a {email}."
+    }
+  },
+  "sector": {
+    "problem": "Il problema",
+    "who": "Per chi",
+    "build": "Cosa stiamo costruendo",
+    "buildLater": "Cosa vogliamo costruire",
+    "buildNote": "Funzionalità previste. Il prodotto è in sviluppo e questo elenco può cambiare lavorando con i primi clienti.",
+    "limits": "Limiti",
+    "limitsTitle": "Cosa non farà.",
+    "others": "Altri settori",
+    "source": "Fonte:",
+    "figure": "Illustrazione",
+    "contact": "Contatti"
+  },
+  "sectors": {
+    "political": {
+      "navTitle": "Politica",
+      "name": "Politica",
+      "tag": "In sviluppo · Priorità attuale",
+      "promise": "Conosci il territorio prima del voto.",
+      "summary": "Risultati storici, scenari sui seggi, conti della campagna e squadre sul campo, per partiti e gruppi politici.",
+      "metaTitle": "Politica: intelligence elettorale e territoriale",
+      "description": "Storico elettorale, priorità territoriali, scenari sui seggi, conti della campagna e squadre su una sola mappa. In sviluppo per partiti e gruppi politici di destra in Europa.",
+      "lead": "Risultati storici, scenari sui seggi, conti della campagna e squadre sul campo in una sola mappa, dall’intero paese a ogni comune.",
+      "figAlt": "Mappa a punti dell’Italia con i 20 capoluoghi di regione.",
+      "figCaption": "L’Italia, il primo paese coperto. In evidenza: i 20 capoluoghi di regione.",
+      "problemTitle": "Regole nuove, vecchi fogli di calcolo.",
+      "problemBody": "Risultati elettorali, dati sulla popolazione, sondaggi e conti della campagna stanno in luoghi e formati diversi. Quando cambia la legge elettorale, i calcoli dei seggi sono da rifare.",
+      "fact": {
+        "value": "24 ott 2026",
+        "body": "È entrata in vigore la nuova legge elettorale italiana. I collegi uninominali non ci sono più, quindi i risultati passati vanno riletti con le nuove regole.",
+        "source": "Legge 180/2026, su Il Sole 24 Ore (in inglese)",
+        "url": "https://en.ilsole24ore.com/art/new-electoral-law-in-force-majority-bonus-preferential-votes-and-the-prime-ministerial-candidate-what-you-need-to-know-AJPzLztB"
+      },
+      "whoTitle": "Partiti, campagne e gruppi politici di destra.",
+      "who": [
         {
           "title": "Sedi di partito",
-          "body": "Uffici strategia e dati che pianificano campagne nazionali e regionali."
+          "body": "Uffici strategia, dati e tesoreria che pianificano campagne nazionali e regionali."
         },
         {
           "title": "Squadre di campagna",
@@ -86,117 +192,314 @@
           "body": "Parlamentari, consiglieri e i loro staff, che seguono il territorio tra un’elezione e l’altra."
         },
         {
-          "title": "Fondazioni e think tank",
-          "body": "Centri studi che hanno bisogno di risultati storici citabili."
+          "title": "Fondazioni e associazioni",
+          "body": "Centri studi e associazioni di categoria che hanno bisogno di risultati citabili."
         }
       ],
-      "principle": "L’analisi territoriale usa solo dati pubblici e aggregati: nessuna lista di elettori, nessun profilo individuale. Analizziamo territori, non persone."
+      "buildTitle": "Dai risultati storici al giorno del voto.",
+      "modules": {
+        "polis": [
+          {
+            "title": "Storico elettorale",
+            "body": "I risultati delle elezioni politiche ed europee a partire dal 1946, per 7.906 comuni italiani, con i dati ISTAT."
+          },
+          {
+            "title": "Priorità territoriali",
+            "body": "I comuni ordinati per margine dei risultati passati, variazione dell’affluenza e popolazione."
+          },
+          {
+            "title": "Scenari sui seggi",
+            "body": "Coalizioni e seggi nazionali con la legge elettorale in vigore da ottobre 2026 e con la precedente."
+          },
+          {
+            "title": "Sondaggi e media",
+            "body": "Sondaggi pubblicati e notizie regionali fianco a fianco, con sintesi dell’IA collegate agli articoli originali."
+          }
+        ],
+        "logos": [
+          {
+            "title": "Donazioni e limiti di spesa",
+            "body": "Registra donazioni e spese, e segnala le voci vicine a un limite di legge."
+          },
+          {
+            "title": "Leggi e votazioni",
+            "body": "Segue disegni di legge e votazioni dai dati parlamentari ufficiali."
+          },
+          {
+            "title": "Attori e istituzioni",
+            "body": "Legami documentati tra politici, partiti e istituzioni, ognuno con la sua fonte."
+          }
+        ],
+        "solo": [
+          {
+            "title": "Volontari e turni",
+            "body": "Disponibilità, incarichi e copertura comune per comune."
+          },
+          {
+            "title": "Percorsi porta a porta",
+            "body": "Percorsi giornalieri per via, mai da liste di elettori."
+          },
+          {
+            "title": "Giorno del voto",
+            "body": "Quali seggi hanno un rappresentante di lista e quali sono ancora scoperti."
+          }
+        ]
+      },
+      "limits": [
+        "Nessuna lista di elettori e nessun profilo individuale. Analizziamo territori, non persone.",
+        "Nessun messaggio su misura per gli elettori. Orthanc aiuta un partito a organizzare il proprio lavoro.",
+        "Gli scenari sono calcoli basati su ipotesi dichiarate. Non sono sondaggi né previsioni."
+      ],
+      "contactTitle": "Parliamo del tuo territorio.",
+      "contactLead": "Raccontaci il tuo territorio e la tua prossima elezione: prepareremo la demo su misura.",
+      "mailSubject": "Richiesta demo Orthanc: politica",
+      "mailBody": "Organizzazione:\nPaese e regione:\nRuolo:\nProssima elezione (tipo e data):\nCosa vorresti vedere nella demo?\n"
     },
-    "software": {
-      "label": "Software",
-      "title": "Tre prodotti, un unico sistema.",
-      "featuresLabel": "Funzionalità"
-    },
-    "polis": {
-      "tag": "Attivo · Italia",
-      "purpose": "Intelligence elettorale per le campagne nazionali e regionali.",
-      "features": [
+    "corporate": {
+      "navTitle": "Aziende",
+      "name": "Aziende",
+      "tag": "In sviluppo · Priorità attuale",
+      "promise": "Approvato non vuol dire costruito.",
+      "summary": "Prescrizioni, scadenze, costi e appaltatori di ogni sito, per energia, multiutility e infrastrutture.",
+      "metaTitle": "Aziende: dal via libera al sito in funzione",
+      "description": "Prescrizioni, scadenze, costi e appaltatori di ogni sito su una sola mappa. In sviluppo per rinnovabili e batterie, multiutility e infrastrutture.",
+      "lead": "Dopo il via libera restano da far combaciare prescrizioni, scadenze, costi e appaltatori. Stiamo costruendo Orthanc per tenerli su una sola mappa, con un obiettivo: meno ritardi prima che il sito entri in funzione.",
+      "figAlt": "Schema del cronoprogramma di un sito: le fasi di lavoro tra il via libera e l’entrata in funzione, con una scadenza segnalata a rischio.",
+      "figCaption": "Dal via libera (a sinistra) al sito in funzione (a destra). Il cerchio segnala una scadenza a rischio.",
+      "problemTitle": "Il permesso è solo l’inizio.",
+      "problemBody": "Le autorizzazioni arrivano con prescrizioni e date di scadenza. Appaltatori, costi e scadenze si seguono in file separati, sito per sito, e un passaggio saltato può emergere tardi.",
+      "fact": {
+        "value": "10,78 GW",
+        "body": "di solare in Italia erano pronti da costruire ma non ancora costruiti al 31 ottobre 2026, in 234 progetti.",
+        "source": "pv magazine Italia, 16 novembre 2026",
+        "url": "https://www.pv-magazine.it/2026/11/16/al-31-ottobre-risultano-234-progetti-fotovoltaici-ready-to-build-per-1078-gw/"
+      },
+      "whoTitle": "Aziende con molti siti da realizzare.",
+      "who": [
         {
-          "title": "Cruscotto nazionale",
-          "body": "I risultati delle politiche 2022 regione per regione, accanto ai sondaggi nazionali attuali."
+          "title": "Rinnovabili e batterie",
+          "body": "Sviluppatori con progetti solari, eolici o di accumulo autorizzati e in attesa del cantiere."
         },
         {
-          "title": "Storico elettorale",
-          "body": "I risultati delle elezioni politiche ed europee dal 1946 per 7.906 comuni, con i dati ISTAT."
+          "title": "Multiutility",
+          "body": "Gruppi con molti lavori aperti insieme, in comuni diversi e con appaltatori diversi."
         },
         {
-          "title": "Priorità territoriali",
-          "body": "I comuni ordinati per contendibilità, affluenza recuperabile e peso demografico."
+          "title": "Infrastrutture e reti elettriche",
+          "body": "Gestori di trasporti e di reti con opere lunghe, divise in molti lotti."
         },
         {
-          "title": "Monitoraggio media",
-          "body": "Notizie regionali e locali in un unico flusso, con sintesi AI verificate sugli articoli originali, e un monitor di YouTube."
-        },
-        {
-          "title": "Clima e tendenze",
-          "body": "Sondaggi a confronto con il risultato del 2022, gradimento dei leader per istituto, i temi nelle notizie e gli indicatori ISTAT."
-        },
-        {
-          "title": "Scenari",
-          "body": "Costruisci coalizioni e simula i seggi a livello nazionale con lo «Stabilicum», la legge elettorale in vigore da ottobre 2026, e con la legge precedente."
-        },
-        {
-          "title": "Calendario elettorale",
-          "body": "Le elezioni passate e le finestre attese per le prossime, sempre indicate come previsioni."
-        },
-        {
-          "title": "Audit e report",
-          "body": "Checksum per ogni dataset, log di validazione e dell’AI, approvazione umana dei nuovi dati e report PDF che distinguono dati grezzi, calcoli e AI."
+          "title": "Segmenti che stiamo ancora studiando",
+          "body": "Data center, porti e hub logistici, nucleare e fondi infrastrutturali. Se lavori in uno di questi, raccontaci che cosa ti rallenta."
         }
       ],
-      "link": "Richiedi una demo di Polis",
-      "alt": "Mappa a punti dell’Italia, dove Orthanc Polis è attivo."
+      "buildTitle": "Ogni sito, dal permesso all’apertura.",
+      "modules": {
+        "polis": [
+          {
+            "title": "Mappa di siti, reti e asset",
+            "body": "Ogni sito autorizzato con stato, scadenze e responsabile."
+          },
+          {
+            "title": "Rischio territoriale e autorizzativo",
+            "body": "Rischio frane e alluvioni, opposizione locale documentata e autorizzazioni precedenti nella zona."
+          },
+          {
+            "title": "Ricorsi e decisioni",
+            "body": "Sentenze e decisioni amministrative su progetti simili nelle vicinanze."
+          }
+        ],
+        "logos": [
+          {
+            "title": "Budget e costi effettivi",
+            "body": "Costi importati da file Excel o CSV e confrontati con il budget, sito per sito."
+          },
+          {
+            "title": "Avvisi sulle norme",
+            "body": "Una segnalazione quando una regola nazionale o regionale cambia e riguarda uno dei tuoi siti."
+          }
+        ],
+        "solo": [
+          {
+            "title": "Scadenze dal tuo cronoprogramma",
+            "body": "Legge le date del tuo cronoprogramma, per esempio da Primavera o Microsoft Project, e segnala quelle a rischio."
+          },
+          {
+            "title": "Prescrizioni, squadre e appaltatori",
+            "body": "Prescrizioni e attività di tutti i siti in un unico calendario, ognuna con un responsabile."
+          },
+          {
+            "title": "Ispezioni",
+            "body": "Le squadre registrano i problemi sul posto e la mappa si aggiorna."
+          }
+        ]
+      },
+      "limits": [
+        "Non crea e non sostituisce il tuo cronoprogramma. Legge quello che hai già.",
+        "Non mostra quanta capacità è libera sulla rete elettrica.",
+        "Non garantisce un’autorizzazione né una data di apertura. Misureremo i risultati con i primi progetti pilota."
+      ],
+      "contactTitle": "Aiutaci a definire i primi progetti pilota.",
+      "contactLead": "Cerchiamo aziende in Italia con progetti autorizzati da costruire. Raccontaci dove rallentano i tuoi siti.",
+      "mailSubject": "Richiesta demo Orthanc: aziende",
+      "mailBody": "Azienda:\nPaese e regione:\nRuolo:\nTipo di siti (per esempio solare, reti, trasporti):\nDove rallentano i tuoi progetti dopo il via libera?\n"
     },
-    "solo": {
-      "tag": "Mobile",
-      "purpose": "Software per le campagne elettorali nelle città e nei comuni.",
-      "features": [
+    "security": {
+      "navTitle": "Sicurezza",
+      "name": "Sicurezza",
+      "tag": "Previsto dal 2028",
+      "promise": "Rischi ed eventi su una sola mappa.",
+      "summary": "Mappe del rischio, storico degli eventi e rapporti con fonti, per protezione civile ed enti di pubblica sicurezza.",
+      "metaTitle": "Sicurezza: rischi ed eventi su una sola mappa",
+      "description": "Mappe del rischio, storico degli eventi, costi di presidio e rapporti con fonti per protezione civile, pubblica sicurezza e infrastrutture critiche. Previsto dal 2028.",
+      "lead": "Pericoli, eventi passati e infrastrutture nella stessa vista, perché gli enti pubblici possano prepararsi sulla base di prove. Questo settore viene dopo politica e aziende.",
+      "figAlt": "Schema di eventi lungo una linea del tempo: alcuni sono verificati, altri sono in attesa di verifica.",
+      "figCaption": "Eventi nel tempo. Pieno: verificato. Vuoto: ancora da verificare.",
+      "problemTitle": "I dati esistono, ma sono sparsi.",
+      "problemBody": "Mappe di pericolosità, registri degli eventi e dati sulle infrastrutture sono tenuti da enti diversi, in sistemi diversi. Metterli insieme per un solo territorio è un lavoro lento.",
+      "fact": {
+        "value": "94,5%",
+        "body": "dei comuni italiani è a rischio frana, alluvione, erosione costiera o valanghe (2024).",
+        "source": "ISPRA, 2025",
+        "url": "https://www.isprambiente.gov.it/it/istituto-informa/comunicati-stampa/anno-2025/dissesto-idrogeologico"
+      },
+      "whoTitle": "Enti pubblici e operatori autorizzati.",
+      "who": [
         {
-          "title": "Risultati per quartiere",
-          "body": "Risultati e mappe fino al singolo quartiere della città."
+          "title": "Protezione civile",
+          "body": "Uffici regionali e locali che preparano i piani e valutano i rischi."
         },
         {
-          "title": "Profilo demografico",
-          "body": "La composizione demografica di ogni quartiere."
+          "title": "Enti di pubblica sicurezza",
+          "body": "Squadre che studiano gli eventi di un territorio e ne riferiscono."
         },
         {
-          "title": "Monitoraggio dello spoglio",
-          "body": "Monitoraggio in tempo reale delle elezioni locali, man mano che arrivano i risultati."
-        },
-        {
-          "title": "Pensato per lo smartphone",
-          "body": "Mobile-first, per le squadre sul territorio."
+          "title": "Infrastrutture critiche",
+          "body": "Operatori autorizzati di reti e servizi essenziali."
         }
       ],
-      "link": "Chiedici di Orthanc Solo",
-      "alt": "Schermata di concept di Orthanc Solo: risultati comunali e mappa dei quartieri della città, con dati inventati.",
-      "caption": "Schermata di concept, non dati reali."
+      "buildTitle": "Dai registri sparsi a un quadro chiaro.",
+      "modules": {
+        "polis": [
+          {
+            "title": "Mappa delle infrastrutture",
+            "body": "Le infrastrutture essenziali, visibili solo a chi è autorizzato."
+          },
+          {
+            "title": "Mappa degli eventi",
+            "body": "Ogni evento con data, tipo, fonte e stato di verifica."
+          },
+          {
+            "title": "Storico degli eventi",
+            "body": "Quanto spesso accadono, dove si concentrano e come cambiano nel tempo."
+          }
+        ],
+        "logos": [
+          {
+            "title": "Costi di presidio",
+            "body": "Personale, sedi e risorse necessari per diversi livelli di copertura."
+          },
+          {
+            "title": "Ricerca con fonti",
+            "body": "Cerca in documenti pubblici e autorizzati, e scrive sintesi che li citano."
+          },
+          {
+            "title": "Rapporti da rivedere",
+            "body": "Bozze con eventi, cronologia e fonti, sempre controllate da una persona."
+          }
+        ],
+        "solo": [
+          {
+            "title": "Squadre e controlli",
+            "body": "Incarichi e stato dei controlli programmati sul campo."
+          }
+        ]
+      },
+      "limits": [
+        "Non è uno strumento di sorveglianza. Non crea profili di privati cittadini.",
+        "Usa solo fonti pubbliche e dati che il cliente è autorizzato a usare.",
+        "Mostra possibili legami tra eventi. Non afferma che uno abbia causato l’altro."
+      ],
+      "contactTitle": "Raccontaci di che cosa avresti bisogno.",
+      "contactLead": "Non accettiamo ancora clienti nel settore sicurezza. Se ci lavori, la tua esperienza può orientare ciò che costruiamo.",
+      "mailSubject": "Richiesta Orthanc: sicurezza",
+      "mailBody": "Organizzazione:\nPaese e regione:\nRuolo:\nChe cosa vorresti vedere sulla mappa?\n"
     },
-    "logos": {
-      "tag": "In arrivo",
-      "purpose": "Un motore finanziario, alimentato da Orthanc Polis e Orthanc Solo, che aiuta un partito a decidere dove, come e quando investire.",
-      "features": [
+    "defence": {
+      "navTitle": "Difesa",
+      "name": "Difesa",
+      "tag": "Previsto dal 2028",
+      "promise": "Scopri da chi dipende una filiera.",
+      "summary": "Fornitori, infrastrutture e gare pubbliche, per aziende della difesa e istituzioni autorizzate.",
+      "metaTitle": "Difesa: fornitori, infrastrutture e gare",
+      "description": "Fornitori, infrastrutture e gare pubbliche su una sola mappa, per le aziende della filiera della difesa e le istituzioni autorizzate. Previsto dal 2028.",
+      "lead": "Fornitori, infrastrutture e gare pubbliche nella stessa vista, con una fonte per ogni legame. Questo settore viene dopo politica e aziende.",
+      "figAlt": "Schema di una filiera su tre livelli: più fornitori dipendono dallo stesso.",
+      "figCaption": "Una filiera su tre livelli. In evidenza: un fornitore da cui dipendono diversi altri.",
+      "problemTitle": "Molti fornitori, nessuna mappa comune.",
+      "problemBody": "Elenchi dei fornitori, documenti societari, gare e dati sulle infrastrutture sono tenuti separati. È difficile vedere dove un programma dipende da una sola azienda, o da un solo luogo.",
+      "fact": null,
+      "whoTitle": "Industria e istituzioni autorizzate.",
+      "who": [
         {
-          "title": "Dove",
-          "body": "I territori in cui ogni euro del budget di campagna conta di più."
+          "title": "Fornitori della difesa",
+          "body": "Aziende che devono conoscere la propria filiera e le gare in arrivo."
         },
         {
-          "title": "Come",
-          "body": "Come ripartire il budget tra territori e attività."
+          "title": "Grandi appaltatori",
+          "body": "Squadre che seguono molti fornitori in più paesi."
         },
         {
-          "title": "Quando",
-          "body": "Quando spendere lungo il calendario elettorale."
-        },
-        {
-          "title": "Un’unica base dati",
-          "body": "Alimentato direttamente dai dati di Orthanc Polis e Orthanc Solo."
+          "title": "Istituzioni autorizzate",
+          "body": "Enti pubblici che studiano capacità industriale e infrastrutture."
         }
       ],
-      "link": "Iscriviti alla lista d’attesa di Orthanc Logos",
-      "mailSubject": "Orthanc Logos: lista d’attesa",
-      "alt": "Anteprima di Orthanc Logos: una rete di punti collegati a forma di cervello."
-    },
-    "contact": {
-      "label": "Contatti",
-      "title": "Parla con Orthanc.",
-      "lead": "Raccontaci il tuo territorio e la tua prossima elezione: costruiremo la demo su misura.",
-      "demo": "Richiedi una demo",
-      "demoSubject": "Richiesta demo Orthanc",
-      "demoBody": "Organizzazione:\nPaese e regione:\nRuolo:\nProssima elezione (tipo e data):\nCosa vorresti vedere nella demo?\n",
-      "email": "Scrivici",
-      "emailSubject": "Richiesta: Orthanc Analytics",
-      "fallback": "I pulsanti non aprono la tua app di posta? Scrivi a {email}."
+      "buildTitle": "Fornitori, siti e gare, collegati.",
+      "modules": {
+        "polis": [
+          {
+            "title": "Mappa dei fornitori",
+            "body": "Stabilimenti e magazzini dall’elenco fornitori del cliente, accanto a porti, ferrovie e strade."
+          },
+          {
+            "title": "Infrastrutture strategiche",
+            "body": "Infrastrutture industriali, energetiche e logistiche da dati aperti."
+          },
+          {
+            "title": "Cambiamenti visti dal satellite",
+            "body": "Immagini dello stesso luogo in date diverse, con fonte e limiti dichiarati."
+          }
+        ],
+        "logos": [
+          {
+            "title": "Gare pubbliche",
+            "body": "Gare europee e nazionali, aggiudicazioni e accordi quadro."
+          },
+          {
+            "title": "Dipendenze della filiera",
+            "body": "Dove un programma dipende da un solo fornitore, con i dati del cliente."
+          },
+          {
+            "title": "Legami tra aziende ed eventi",
+            "body": "Acquisizioni, contratti e nuove regole, ognuno collegato a un documento."
+          }
+        ],
+        "solo": [
+          {
+            "title": "Ispezioni dei siti",
+            "body": "Liste di controllo, documenti e problemi registrati durante le visite agli impianti."
+          }
+        ]
+      },
+      "limits": [
+        "Usa solo fonti aperte e dati che il cliente è autorizzato a usare.",
+        "Non individua i proprietari nascosti di un’azienda. Mostra legami documentati.",
+        "Non pianifica operazioni o movimenti delle forze armate."
+      ],
+      "contactTitle": "Raccontaci di che cosa avresti bisogno.",
+      "contactLead": "Non accettiamo ancora clienti nel settore difesa. Se ci lavori, la tua esperienza può orientare ciò che costruiamo. Non inviare informazioni classificate o riservate.",
+      "mailSubject": "Richiesta Orthanc: difesa",
+      "mailBody": "Organizzazione:\nPaese:\nRuolo:\nChe cosa vorresti vedere sulla mappa?\n"
     }
   },
   "moved": {

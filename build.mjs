@@ -2,10 +2,10 @@
 // Builds the static site into dist/. No dependencies: Node 18+ only.
 //
 //   node build.mjs          build dist/
-//   node build.mjs --strict also fail while a detail (address, email provider) is still a placeholder
+//   node build.mjs --strict also fail while a founder's name is missing
 //
 // English pages are written at the site root, Italian pages under /it/.
-// One page (home) plus the legal pages. Copy lives in src/i18n/{en,it}.json, who runs the site in
+// A home page, one page per sector and the legal pages. Copy lives in src/i18n/{en,it}.json, who runs the site in
 // src/config/site.json, map data in src/content/maps.json.
 
 import fs from 'node:fs';
@@ -33,6 +33,10 @@ const content = {
 // Page registry: id, i18n key, file name per language, template.
 const PAGES = [
   { id: 'home', key: 'home', slug: { en: 'index.html', it: 'index.html' }, tpl: 'home' },
+  { id: 'political', key: 'sectors.political', slug: { en: 'political.html', it: 'politica.html' }, tpl: 'sector' },
+  { id: 'corporate', key: 'sectors.corporate', slug: { en: 'corporate.html', it: 'aziende.html' }, tpl: 'sector' },
+  { id: 'security', key: 'sectors.security', slug: { en: 'security.html', it: 'sicurezza.html' }, tpl: 'sector' },
+  { id: 'defence', key: 'sectors.defence', slug: { en: 'defence.html', it: 'difesa.html' }, tpl: 'sector' },
   { id: 'privacy', key: 'legal.privacy', slug: { en: 'privacy.html', it: 'privacy.html' }, tpl: 'legal' },
   { id: 'cookies', key: 'legal.cookies', slug: { en: 'cookies.html', it: 'cookie.html' }, tpl: 'legal' },
   { id: 'terms', key: 'legal.terms', slug: { en: 'terms.html', it: 'termini.html' }, tpl: 'legal' },
@@ -47,7 +51,7 @@ const byId = Object.fromEntries(PAGES.map(p => [p.id, p]));
 const MOVED = [
   { slug: { en: 'polis.html', it: 'polis.html' }, hash: 'polis' },
   { slug: { en: 'investors.html', it: 'investitori.html' }, hash: '' },
-  { slug: { en: 'company.html', it: 'azienda.html' }, hash: 'built-for' },
+  { slug: { en: 'company.html', it: 'azienda.html' }, hash: 'sectors' },
   { slug: { en: 'contact.html', it: 'contatti.html' }, hash: 'contact' },
 ];
 
@@ -71,9 +75,7 @@ for (const a of LANGS) for (const b of LANGS) {
 const founders = site.company.founders ?? [];
 if (!founders.length) errors.push('company.founders is empty: the site must say who runs it');
 founders.forEach((n, i) => { if (!n) warnings.push(`company.founders[${i}] is not set: shown as a placeholder on the site`); });
-if (!site.company.address) warnings.push('company.address is not set: shown as a placeholder in the footer, privacy policy and terms');
 if (!site.company.email) errors.push('company.email is not set');
-if (!site.privacy?.emailProvider) warnings.push('privacy.emailProvider is not set: shown as a placeholder in the privacy policy');
 
 // ---------------------------------------------------------------- assets
 

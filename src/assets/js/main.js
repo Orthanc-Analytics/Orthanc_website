@@ -79,7 +79,7 @@
 
   // ---------------------------------------------------------------- reveal on scroll
   if ('IntersectionObserver' in window && !reduceMotion.matches) {
-    const items = d.querySelectorAll('.sec__head, .audience__item, .mod, .band__in');
+    const items = d.querySelectorAll('.sec__head, .audience__item, .sector, .plat__item, .mod, .fact, .limits li, .band__in');
     const io = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {

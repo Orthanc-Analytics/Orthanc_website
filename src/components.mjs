@@ -11,13 +11,23 @@ export function linkArrow(href, text, attrs = '') {
 }
 
 // Link to a section of the home page: a plain fragment on the home page itself, so the browser scrolls
-// without reloading; a relative link to the home page from the legal pages.
+// without reloading; a relative link to the home page from every other page.
 export function section(c, hash) {
   return c.page.id === 'home' ? `#${hash}` : c.href('home', { hash });
 }
 
-// The three products, in the order of the home page. Product names are the same in both languages.
-export const PRODUCTS = [['polis', 'Orthanc Polis', 'Polis'], ['solo', 'Orthanc Solo', 'Solo'], ['logos', 'Orthanc Logos', 'Logos']];
+// The four sectors, in the order we work on them. Each has its own page (src/pages/sector.mjs) and its copy
+// under `sectors.<id>`. `later` marks the sectors that are planned: their pages invite an email, not a demo.
+export const SECTORS = [
+  { id: 'political' },
+  { id: 'corporate' },
+  { id: 'security', later: true },
+  { id: 'defence', later: true },
+];
+export const sectorOf = c => SECTORS.find(s => s.id === c.page.id);
+
+// The three modules, in the order of the home page. Their names are the same in both languages.
+export const PRODUCTS = [['polis', 'Orthanc Polis'], ['logos', 'Orthanc Logos'], ['solo', 'Orthanc Solo']];
 
 export function mailto(email, subject, body = '') {
   const q = [`subject=${encodeURIComponent(subject)}`];
@@ -63,6 +73,25 @@ export function italyMap(c, { pins = true, caption = '', className = '', alt } =
   </figure>`;
 }
 
+// Contact band that closes the home page and every sector page. `primary` and `secondary` are { href, text }.
+export function contactBand(c, { idx, label, title, lead, primary, secondary }) {
+  const email = c.site.company.email;
+  return `<section class="band band--cta" id="contact" aria-labelledby="contact-title">
+    <div class="band__bg" aria-hidden="true"></div>
+    <div class="wrap band__in">
+      <p class="idx mono"><span class="idx__n">[${idx}]</span> ${label}</p>
+      <h2 class="h2" id="contact-title">${title}</h2>
+      <p class="lead">${lead}</p>
+      <div class="actions">
+        ${btn(primary.href, primary.text)}
+        ${secondary ? btn(secondary.href, secondary.text, 'ghost') : ''}
+      </div>
+      <p class="note">${c.t('home.contact.fallback').replace('{email}', `<a href="mailto:${email}">${c.esc(email)}</a>`)}</p>
+      ${privacyNote(c)}
+    </div>
+  </section>`;
+}
+
 export function fmtDate(c, ymd) {
   const [y, m, d] = ymd.split('-').map(Number);
   return new Intl.DateTimeFormat(c.lang === 'it' ? 'it-IT' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
@@ -83,13 +112,19 @@ export function privacyNote(c) {
   return `<p class="mailnote">${c.t('common.mailNote', { link })}</p>`;
 }
 
+// Where the founders are: the city, preceded by the street address once company.address is set.
+export function location(c) {
+  const { address } = c.site.company;
+  return `${address ? `${c.esc(address)}, ` : ''}${c.t('common.operator.city')}`;
+}
+
 // Who runs the site before incorporation (footer of every page): founders, address, email.
 export function operatorBlock(c) {
   const co = c.site.company;
   const email = `<a href="mailto:${co.email}">${c.esc(co.email)}</a>`;
   return `<div class="who">
     <p class="who__line">${c.t('common.operator.who', { founders: founderNames(c) })}</p>
-    <p class="who__addr">${c.t('common.operator.address', { address: c.ph(co.address, 'common.placeholders.address'), email })}</p>
+    <p class="who__addr">${location(c)} · ${email}</p>
     ${privacyNote(c)}
   </div>`;
 }

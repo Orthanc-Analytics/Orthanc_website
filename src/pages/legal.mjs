@@ -1,14 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { crumbs, fmtDate, founderNames, privacyNote } from '../components.mjs';
+import { crumbs, fmtDate, founderNames, location, privacyNote } from '../components.mjs';
 
 const LEGAL_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'legal');
 
 // Legal texts live in src/legal/<page>.<lang>.html. Tokens:
 //   {{founders}}                 the founders' names, "A and B" / "A e B" (placeholder when missing)
-//   {{address}}                  contact address (placeholder when missing)
-//   {{emailProvider}}            email provider named in the privacy policy (placeholder when missing)
+//   {{address}}                  the city, preceded by the street address when it is set
+//   {{emailProvider}}            " (Name)" after "our email service provider", or nothing when it is not set
 //   {{email}}                    mailto link
 //   {{mailNote}}                 short privacy note, placed after an email address (not in the privacy policy)
 //   {{link:<page>}}              relative link to another page, same language
@@ -19,8 +19,8 @@ export default function legal(c) {
   let html = fs.readFileSync(path.join(LEGAL_DIR, `${name}.${c.lang}.html`), 'utf8');
   const tokens = {
     founders: founderNames(c),
-    address: c.ph(co.address, 'common.placeholders.address'),
-    emailProvider: c.ph(c.site.privacy?.emailProvider, 'common.placeholders.emailProvider'),
+    address: location(c),
+    emailProvider: c.site.privacy?.emailProvider ? ` (${c.esc(c.site.privacy.emailProvider)})` : '',
     email: `<a href="mailto:${co.email}">${c.esc(co.email)}</a>`,
     mailNote: privacyNote(c),
     siteUrl: c.esc(c.site.siteUrl),

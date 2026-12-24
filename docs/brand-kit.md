@@ -4,9 +4,11 @@ The reference for anyone writing, designing or updating the website (and, later,
 
 ## 1. Mission, positioning, audience
 
-**Mission (draft).** Give Europe's political decision-makers evidence they can verify.
+**Mission (draft).** Give Europe's decision-makers evidence about their territory that they can verify.
 
-**Positioning.** Political intelligence for Europe, built on verifiable data. Live in Italy, built for Europe. For right-wing parties, campaigns and political groups across Europe.
+**Positioning.** Territorial intelligence for Europe, built on verifiable data. In development, Italy first. Four sectors on one system: political and corporate now, security and defence planned from 2028.
+
+**Each sector speaks for itself.** The home page is sector-neutral. The political positioning (right-wing parties, campaigns and political groups) appears only on the political page, so a company or a public body never has to read it first.
 
 **Core line.** *We analyse places, not people.* / *Analizziamo territori, non persone.*
 Territorial intelligence from public aggregate data, with no voter files and no individual profiles. This is both an ethical position and the product's fit with EU rules (GDPR, Regulation (EU) 2024/900 on political advertising).
@@ -18,7 +20,10 @@ Territorial intelligence from public aggregate data, with no voter files and no 
 | Party headquarters (strategy and data offices) | One verified view of the territory; numbers they can cite internally |
 | Campaign managers | Where to send candidates, volunteers and budget; what changed since last time |
 | Elected officials and their staff | Their territory between elections |
-| Political foundations, think tanks | Historical results they can cite |
+| Political foundations, think tanks, trade associations | Historical results they can cite |
+| Companies: renewables and batteries, multi-utilities, infrastructure and power grids | Conditions, deadlines, costs and contractors for every approved site |
+| Security (from 2028): civil protection, public-safety bodies, critical infrastructure | Risks and incidents on one map, with sources |
+| Defence (from 2028): supply-chain companies, authorised institutions | Suppliers, infrastructure and tenders, connected and sourced |
 
 | Secondary | What they need from us |
 |---|---|
@@ -33,10 +38,10 @@ Calm, precise, evidence-first. The site should feel "calm, clear, almost inevita
 
 1. **Short sentences, plain words.** Explain a technical term the first time it appears ("uniform swing: the national change applied evenly to every constituency").
 2. **Every number shows its source and date.** No number without a caption.
-3. **Say what is not live.** "Not yet live", "preview", "not in force", "projected" are features, not weaknesses.
+3. **Say what is not live.** "In development", "planned", "projected" are features, not weaknesses. Every sector page has a "What it will not do" section.
 4. **No hype.** Avoid "revolutionary", "unprecedented", "cutting-edge", "AI-powered" as a selling point, "#1", "most accurate".
-5. **Descriptive links.** Never "Learn more" / "Scopri di più". Write where the link goes: "Request a Polis demo", "Join the Orthanc Logos waiting list".
-6. **Always "Orthanc Polis"**, never "Polis" alone in headings or first mentions: "Orthanc" is also an open-source medical-imaging server and "Polis" (Pol.is) a deliberation tool. The same goes for Orthanc Solo and Orthanc Logos. Short names (Polis, Solo, Logos) are allowed only in the header navigation and in link labels inside a product row whose heading already gives the full name (e.g. "Request a Polis demo").
+5. **Descriptive links.** Never "Learn more" / "Scopri di più". Write where the link goes: "Request a demo", "Join the Orthanc Logos waiting list".
+6. **Always "Orthanc Polis"**, never "Polis" alone in headings or first mentions: "Orthanc" is also an open-source medical-imaging server and "Polis" (Pol.is) a deliberation tool. The same goes for Orthanc Solo and Orthanc Logos. 
 7. **Italian: "tu"** for the reader, consistently. Typographic apostrophes (’) and Italian quotes («»).
 
 **Words to avoid (legal and reputational risk)**
@@ -70,7 +75,7 @@ Calm, precise, evidence-first. The site should feel "calm, clear, almost inevita
 
 ## 4. Colour
 
-Monochrome. Colour is information, so we almost never use it.
+Monochrome. There is no accent colour: emphasis comes from white against grey.
 
 | Token | Dark (default) | Inverted section | Use |
 |---|---|---|---|
@@ -80,7 +85,6 @@ Monochrome. Colour is information, so we almost never use it.
 | `--fg-2` | `#c9cdd4` | `#2b2f36` | Body text |
 | `--muted` | `#8b93a1` | `#555b66` | Labels, captions (both ≥ 6.8:1 contrast) |
 | `--line` | white 13% | black 14% | Hairlines |
-| `--live` | `#4ade80` | n/a | **Only** "live" status dots |
 
 ## 5. Typography
 
@@ -93,14 +97,14 @@ Monochrome. Colour is information, so we almost never use it.
 
 - Square corners, 1 px hairline grids, generous whitespace, a 12-column feel.
 - Section pattern: mono index + label → large headline → (optional) one-sentence lead → content.
-- One page, Palantir-style: a hero with the dot map, a short "built for" list, one full-width row per product (name, status, purpose, feature list, visual), a contact band. Legal pages use prose with a table of contents.
+- Home: a hero with the dot map, the four sectors in a 2×2 grid (current focus on top), the three modules, the principles, a contact band. Sector pages share one template: promise and diagram, problem with one sourced figure, audience, planned features by module, limits, contact. Legal pages use prose with a table of contents.
 - Buttons: solid (primary) or outlined (secondary), always with a descriptive label and an arrow.
 - Mobile first: design at 360–390 px first, then add columns at 600 / 960 / 1100 px.
 
 ## 7. Imagery
 
-- **Dot-matrix maps** (Natural Earth data, generated by `npm run map`): Italy in white = live; the rest of Europe in grey.
-- **Product visuals** in monochrome (`grayscale`, higher contrast). Label illustrative images as such.
+- **Dot-matrix maps** (Natural Earth data, generated by `npm run map`): Italy in white = where we start; the rest of Europe in grey.
+- **Sector diagrams** (`src/figures.mjs`): white and grey line drawings without text, always captioned as illustrations.
 - Never show fabricated numbers as if they were real.
 - No stock photos of crowds, flags, ballot boxes or politicians.
 

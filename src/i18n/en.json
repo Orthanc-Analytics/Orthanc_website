@@ -11,7 +11,7 @@
     "placeholder": "[TO COMPLETE]",
     "breadcrumbHome": "Home",
     "breadcrumbLabel": "Breadcrumb",
-    "ogAlt": "Orthanc Analytics: political intelligence for Europe. Dot map of Europe with Italy highlighted.",
+    "ogAlt": "Orthanc Analytics: territorial intelligence for Europe. Dot map of Europe with Italy highlighted.",
     "social": {
       "linkedin": "LinkedIn",
       "x": "X"
@@ -19,14 +19,17 @@
     "nav": {
       "label": "Main",
       "menu": "Menu",
-      "close": "Close"
+      "close": "Close",
+      "platform": "Platform"
     },
     "cta": {
       "demo": "Request a demo",
-      "demoShort": "Demo"
+      "demoShort": "Demo",
+      "email": "Email us",
+      "emailShort": "Email"
     },
     "footer": {
-      "claim": "Political intelligence for Europe, built on verifiable data.",
+      "claim": "Territorial intelligence for Europe, built on verifiable data.",
       "contactTitle": "Contact",
       "navLabel": "Footer",
       "software": "Software",
@@ -36,7 +39,8 @@
       "terms": "Terms of use",
       "accessibility": "Accessibility statement",
       "noCookies": "This site uses no cookies",
-      "mapData": "Map data: Natural Earth"
+      "mapData": "Map data: Natural Earth",
+      "sectors": "Sectors"
     },
     "operator": {
       "who": "Orthanc Analytics is a project by {founders} — company in formation.",
@@ -52,30 +56,134 @@
   },
   "maps": {
     "europeAlt": "Dot map of Europe.",
-    "europeCaption": "<span class=\"mono\">Fig. 01</span> White: Orthanc Polis is live (Italy). Grey: other European countries.",
+    "europeCaption": "<span class=\"mono\">Fig. 01</span> White: Italy, where we start. Grey: other European countries.",
     "italyAlt": "Dot map of Italy with the 20 regional capitals marked."
   },
   "home": {
     "meta": {
-      "title": "Orthanc Analytics | Electoral intelligence for Europe",
-      "description": "One verified view of the electorate for right-wing parties, campaigns and political groups across Europe: Orthanc Polis, Orthanc Solo and Orthanc Logos."
+      "title": "Orthanc Analytics | Territorial intelligence for Europe",
+      "description": "Orthanc brings places, money, rules and field work onto one map, with a source for every figure. In development for politics, companies, security and defence."
     },
     "hero": {
-      "eyebrow": "Electoral intelligence · Live in Italy · Built for Europe",
-      "title": "Political intelligence for Europe.",
-      "lead": "One verified view of the electorate, from the national map to every municipality.",
+      "eyebrow": "In development · Italy first · Built for Europe",
+      "title": "Territorial intelligence for Europe.",
+      "lead": "Orthanc brings places, money, rules and field work onto one map, and shows the source of every figure.",
       "tickerPause": "Pause",
       "tickerPlay": "Play",
       "tickerPauseLabel": "Pause the map animation",
       "tickerPlayLabel": "Play the map animation"
     },
-    "builtFor": {
-      "label": "Built for",
-      "title": "Right-wing parties, campaigns and political groups.",
-      "audience": [
+    "sectors": {
+      "label": "Sectors",
+      "title": "One system, four sectors.",
+      "lead": "We are building for politics and companies first. Security and defence follow, planned from 2028."
+    },
+    "platform": {
+      "label": "Platform",
+      "title": "Three modules, one set of data.",
+      "lead": "Every sector uses the same three modules, set up for its own work. Orthanc Polis is being built now. Orthanc Logos and Orthanc Solo come next.",
+      "modules": [
+        {
+          "id": "polis",
+          "name": "Orthanc Polis",
+          "tag": "In development",
+          "purpose": "Geographic intelligence",
+          "body": "Puts results, population, sites, networks and risks on one map, from the whole country down to a single municipality.",
+          "link": "",
+          "mailSubject": ""
+        },
+        {
+          "id": "logos",
+          "name": "Orthanc Logos",
+          "tag": "Planned",
+          "purpose": "Money, rules and actors",
+          "body": "Compares budgets with actual costs, follows laws and decisions, and links organisations through documented sources.",
+          "link": "Join the Orthanc Logos waiting list",
+          "mailSubject": "Orthanc Logos: waiting list"
+        },
+        {
+          "id": "solo",
+          "name": "Orthanc Solo",
+          "tag": "Planned",
+          "purpose": "Field work",
+          "body": "Gives teams their tasks, deadlines and inspections, and sends what they find back to the map.",
+          "link": "",
+          "mailSubject": ""
+        }
+      ]
+    },
+    "principles": {
+      "label": "Principles",
+      "title": "Evidence you can check.",
+      "items": [
+        {
+          "title": "Calculated, never invented",
+          "body": "Figures are calculated from official sources. AI helps to search and summarise documents. It never generates a number."
+        },
+        {
+          "title": "A source for every figure",
+          "body": "Each figure keeps its origin, its date and the steps applied to it."
+        },
+        {
+          "title": "Places, not people",
+          "body": "We analyse territories with public, aggregate data. We do not build profiles of individuals."
+        },
+        {
+          "title": "Your data stays yours",
+          "body": "Client data will be hosted in the European Union and never shared with other clients."
+        }
+      ]
+    },
+    "contact": {
+      "label": "Contact",
+      "title": "Talk to Orthanc.",
+      "lead": "Tell us which sector you work in and what you need to see on the map.",
+      "demo": "Request a demo",
+      "demoSubject": "Orthanc demo request",
+      "demoBody": "Organisation:\nSector (political, corporate, security, defence):\nCountry and region:\nYour role:\nWhat would you like to see in the demo?\n",
+      "email": "Email us",
+      "emailSubject": "Enquiry: Orthanc Analytics",
+      "fallback": "Buttons not opening your email app? Write to {email}."
+    }
+  },
+  "sector": {
+    "problem": "The problem",
+    "who": "Who it is for",
+    "build": "What we are building",
+    "buildLater": "What we plan to build",
+    "buildNote": "Planned features. The product is in development, and this list may change as we work with the first clients.",
+    "limits": "Limits",
+    "limitsTitle": "What it will not do.",
+    "others": "Other sectors",
+    "source": "Source:",
+    "figure": "Illustration",
+    "contact": "Contact"
+  },
+  "sectors": {
+    "political": {
+      "navTitle": "Political",
+      "name": "Political",
+      "tag": "In development · Current focus",
+      "promise": "Know the territory before the vote.",
+      "summary": "Past results, seat scenarios, campaign finance and field teams, for parties and political groups.",
+      "metaTitle": "Political: electoral and territorial intelligence",
+      "description": "Electoral history, territorial priorities, seat scenarios, campaign finance and field teams on one map. In development for right-wing parties and political groups in Europe.",
+      "lead": "Past results, seat scenarios, campaign finance and field teams on one map, from the whole country down to each municipality.",
+      "figAlt": "Dot map of Italy with the 20 regional capitals marked.",
+      "figCaption": "Italy, the first country covered. Marked: the 20 regional capitals.",
+      "problemTitle": "New rules, old spreadsheets.",
+      "problemBody": "Election results, population data, polls and campaign accounts sit in separate places and formats. When the electoral law changes, the seat calculations have to be done again.",
+      "fact": {
+        "value": "24 Oct 2026",
+        "body": "Italy’s new electoral law came into force. Single-member constituencies are gone, so past results have to be read again under the new rules.",
+        "source": "Law 180/2026, in Il Sole 24 Ore",
+        "url": "https://en.ilsole24ore.com/art/new-electoral-law-in-force-majority-bonus-preferential-votes-and-the-prime-ministerial-candidate-what-you-need-to-know-AJPzLztB"
+      },
+      "whoTitle": "Right-wing parties, campaigns and political groups.",
+      "who": [
         {
           "title": "Party headquarters",
-          "body": "Strategy and data offices planning national and regional campaigns."
+          "body": "Strategy, data and treasury offices planning national and regional campaigns."
         },
         {
           "title": "Campaign teams",
@@ -86,117 +194,314 @@
           "body": "Representatives and their staff, following their territory between elections."
         },
         {
-          "title": "Foundations and think tanks",
-          "body": "Research teams that need historical results they can cite."
+          "title": "Foundations and associations",
+          "body": "Research teams and trade associations that need results they can cite."
         }
       ],
-      "principle": "Territorial analysis uses public, aggregate data only: no voter files, no individual profiles. We analyse places, not people."
+      "buildTitle": "From past results to election day.",
+      "modules": {
+        "polis": [
+          {
+            "title": "Electoral history",
+            "body": "General and European election results going back to 1946, for 7,906 Italian municipalities, with ISTAT data."
+          },
+          {
+            "title": "Territorial priorities",
+            "body": "Municipalities ranked by how close past results were, how turnout changed and how many people live there."
+          },
+          {
+            "title": "Seat scenarios",
+            "body": "Coalitions and national seat totals under the electoral law in force since October 2026 and under the previous one."
+          },
+          {
+            "title": "Polls and media",
+            "body": "Published polls and regional news side by side, with AI summaries linked to the original articles."
+          }
+        ],
+        "logos": [
+          {
+            "title": "Donations and spending limits",
+            "body": "Records donations and spending, and flags entries that come close to a legal limit."
+          },
+          {
+            "title": "Laws and votes",
+            "body": "Follows bills and recorded votes from official parliamentary data."
+          },
+          {
+            "title": "Actors and institutions",
+            "body": "Documented links between politicians, parties and institutions, each with its source."
+          }
+        ],
+        "solo": [
+          {
+            "title": "Volunteers and shifts",
+            "body": "Availability, assignments and coverage by municipality."
+          },
+          {
+            "title": "Door-to-door routes",
+            "body": "Daily routes by street, never from voter lists."
+          },
+          {
+            "title": "Election day",
+            "body": "Which polling stations have a party representative, and which are still uncovered."
+          }
+        ]
+      },
+      "limits": [
+        "No voter files and no individual profiles. We analyse places, not people.",
+        "No tailored messages to voters. Orthanc helps a party plan its own work.",
+        "Scenarios are calculations based on stated assumptions. They are not opinion polls or predictions."
+      ],
+      "contactTitle": "Talk to us about your territory.",
+      "contactLead": "Tell us your territory and your next election, and we will prepare the demo around them.",
+      "mailSubject": "Orthanc demo request: political",
+      "mailBody": "Organisation:\nCountry and region:\nYour role:\nNext election (type and date):\nWhat would you like to see in the demo?\n"
     },
-    "software": {
-      "label": "Software",
-      "title": "Three products, one system.",
-      "featuresLabel": "Features"
-    },
-    "polis": {
-      "tag": "Live · Italy",
-      "purpose": "Electoral intelligence for national and regional campaigns.",
-      "features": [
+    "corporate": {
+      "navTitle": "Corporate",
+      "name": "Corporate",
+      "tag": "In development · Current focus",
+      "promise": "Approved is not built.",
+      "summary": "Conditions, deadlines, costs and contractors for every site, for energy, utilities and infrastructure.",
+      "metaTitle": "Corporate: from approval to a working site",
+      "description": "Permit conditions, deadlines, costs and contractors for every site on one map. In development for renewables and batteries, multi-utilities and infrastructure.",
+      "lead": "After a project is approved, conditions, deadlines, costs and contractors still have to come together. We are building Orthanc to keep them on one map, with one aim: fewer delays before the site is working.",
+      "figAlt": "Diagram of a site schedule: work phases between approval and a working site, with one deadline marked as at risk.",
+      "figCaption": "From approval (left) to a working site (right). The ring marks a deadline at risk.",
+      "problemTitle": "The permit is only the start.",
+      "problemBody": "Approvals come with conditions and expiry dates. Contractors, costs and deadlines are followed in separate files, site by site, so a missed step can surface late.",
+      "fact": {
+        "value": "10.78 GW",
+        "body": "of solar in Italy was ready to build but not yet built on 31 October 2026, across 234 projects.",
+        "source": "pv magazine Italia, 16 November 2026",
+        "url": "https://www.pv-magazine.it/2026/11/16/al-31-ottobre-risultano-234-progetti-fotovoltaici-ready-to-build-per-1078-gw/"
+      },
+      "whoTitle": "Companies with many sites to deliver.",
+      "who": [
         {
-          "title": "National dashboard",
-          "body": "The 2022 general election results region by region, next to current national polls."
+          "title": "Renewables and batteries",
+          "body": "Developers with authorised solar, wind or storage projects waiting for construction."
         },
         {
-          "title": "Electoral history",
-          "body": "General and European election results since 1946 for 7,906 municipalities, with ISTAT data."
+          "title": "Multi-utilities",
+          "body": "Groups running many works at once, across different municipalities and contractors."
         },
         {
-          "title": "Territorial priorities",
-          "body": "Municipalities ranked by how contested they are, how much turnout can be recovered and how large their population is."
+          "title": "Infrastructure and power grids",
+          "body": "Transport and grid operators managing long works in many lots."
         },
         {
-          "title": "Media monitoring",
-          "body": "Regional and local news in one feed, with AI summaries checked against the source articles, and a YouTube monitor."
-        },
-        {
-          "title": "Climate and trends",
-          "body": "Polls compared with the 2022 result, leader ratings by pollster, the issues in the news and ISTAT indicators."
-        },
-        {
-          "title": "Scenarios",
-          "body": "Build coalitions and simulate national seat totals under the ‘Stabilicum’, the electoral law in force since October 2026, and under the previous law."
-        },
-        {
-          "title": "Election calendar",
-          "body": "Past elections and the expected windows for the next ones, always marked as projected."
-        },
-        {
-          "title": "Audit and reports",
-          "body": "Checksums for every dataset, validation and AI logs, human approval of new data, and PDF reports that mark what is raw data, calculation or AI."
+          "title": "Segments we are still studying",
+          "body": "Data centres, ports and logistics hubs, nuclear, and infrastructure funds. If you work in one of these, tell us what slows you down."
         }
       ],
-      "link": "Request a Polis demo",
-      "alt": "Dot map of Italy, where Orthanc Polis is live."
+      "buildTitle": "Every site, from permit to opening.",
+      "modules": {
+        "polis": [
+          {
+            "title": "Map of sites, networks and assets",
+            "body": "Every authorised site with its status, deadlines and owner."
+          },
+          {
+            "title": "Territorial and permitting risk",
+            "body": "Landslide and flood risk, documented local opposition and earlier permits in the area."
+          },
+          {
+            "title": "Appeals and decisions",
+            "body": "Court rulings and administrative decisions on similar projects nearby."
+          }
+        ],
+        "logos": [
+          {
+            "title": "Budget and actual costs",
+            "body": "Costs imported from Excel or CSV files and compared with the budget, site by site."
+          },
+          {
+            "title": "Regulatory alerts",
+            "body": "A notice when a national or regional rule changes and affects one of your sites."
+          }
+        ],
+        "solo": [
+          {
+            "title": "Deadlines from your schedule",
+            "body": "Reads the dates in your own construction schedule, for example from Primavera or Microsoft Project, and flags the ones at risk."
+          },
+          {
+            "title": "Conditions, teams and contractors",
+            "body": "Permit conditions and tasks for all sites in one calendar, each with a person responsible."
+          },
+          {
+            "title": "Inspections",
+            "body": "Field teams record problems on site, and the map is updated."
+          }
+        ]
+      },
+      "limits": [
+        "It does not build or replace your construction schedule. It reads the one you already have.",
+        "It does not show how much capacity is free on the power grid.",
+        "It does not guarantee a permit or an opening date. We will measure results with the first pilots."
+      ],
+      "contactTitle": "Help us shape the first pilots.",
+      "contactLead": "We are looking for companies in Italy with authorised projects to build. Tell us where your sites slow down.",
+      "mailSubject": "Orthanc demo request: corporate",
+      "mailBody": "Company:\nCountry and region:\nYour role:\nType of sites (for example solar, grid, transport):\nWhere do your projects slow down after approval?\n"
     },
-    "solo": {
-      "tag": "Mobile",
-      "purpose": "Software for election campaigns in cities and municipalities.",
-      "features": [
+    "security": {
+      "navTitle": "Security",
+      "name": "Security",
+      "tag": "Planned from 2028",
+      "promise": "Risks and events on one map.",
+      "summary": "Risk maps, incident history and sourced reports, for civil protection and public-safety bodies.",
+      "metaTitle": "Security: risks and events on one map",
+      "description": "Risk maps, incident history, coverage costs and sourced reports for civil protection, public-safety bodies and critical infrastructure. Planned from 2028.",
+      "lead": "Hazards, past incidents and infrastructure in the same view, so that public bodies can prepare with evidence. This sector follows politics and companies.",
+      "figAlt": "Diagram of incidents along a timeline: some are verified, others are still waiting for verification.",
+      "figCaption": "Incidents over time. Filled: verified. Hollow: still to be verified.",
+      "problemTitle": "The data exists, but it is scattered.",
+      "problemBody": "Hazard maps, incident records and infrastructure data are kept by different bodies, in different systems. Putting them together for one territory is slow work.",
+      "fact": {
+        "value": "94.5%",
+        "body": "of Italian municipalities are at risk of landslides, floods, coastal erosion or avalanches (2024).",
+        "source": "ISPRA, 2025",
+        "url": "https://www.isprambiente.gov.it/it/istituto-informa/comunicati-stampa/anno-2025/dissesto-idrogeologico"
+      },
+      "whoTitle": "Public bodies and authorised operators.",
+      "who": [
         {
-          "title": "Neighbourhood results",
-          "body": "Results and maps down to each neighbourhood of the city."
+          "title": "Civil protection",
+          "body": "Regional and local offices that prepare plans and assess risk."
         },
         {
-          "title": "Demographic profile",
-          "body": "The demographic make-up of every district."
+          "title": "Public-safety bodies",
+          "body": "Teams that study incidents across a territory and report on them."
         },
         {
-          "title": "Election-night monitoring",
-          "body": "Live monitoring of local elections as the results come in."
-        },
-        {
-          "title": "Built for phones",
-          "body": "Mobile-first, for campaign teams in the field."
+          "title": "Critical infrastructure",
+          "body": "Authorised operators of essential networks and services."
         }
       ],
-      "link": "Ask us about Orthanc Solo",
-      "alt": "Concept screen of Orthanc Solo: municipal results and a map of the city’s wards, with invented data.",
-      "caption": "Concept screen, not real data."
+      "buildTitle": "From scattered records to a clear picture.",
+      "modules": {
+        "polis": [
+          {
+            "title": "Infrastructure map",
+            "body": "Essential infrastructure, visible only to the people authorised to see it."
+          },
+          {
+            "title": "Incident map",
+            "body": "Each event with its date, type, source and verification status."
+          },
+          {
+            "title": "Incident history",
+            "body": "How often events happen, where they concentrate and how that changes over time."
+          }
+        ],
+        "logos": [
+          {
+            "title": "Cost of coverage",
+            "body": "Staff, facilities and resources needed for different levels of coverage."
+          },
+          {
+            "title": "Research with sources",
+            "body": "Searches public and authorised documents, and writes summaries that cite them."
+          },
+          {
+            "title": "Reports for review",
+            "body": "Drafts with events, timelines and sources, always checked by a person."
+          }
+        ],
+        "solo": [
+          {
+            "title": "Teams and checks",
+            "body": "Assignments and status for planned checks in the field."
+          }
+        ]
+      },
+      "limits": [
+        "It is not a surveillance tool. It does not profile private individuals.",
+        "It uses only public sources and data the client is authorised to use.",
+        "It shows possible links between events. It does not claim that one caused another."
+      ],
+      "contactTitle": "Tell us what you would need.",
+      "contactLead": "We are not taking on security clients yet. If you work in this field, your experience can shape what we build.",
+      "mailSubject": "Orthanc enquiry: security",
+      "mailBody": "Organisation:\nCountry and region:\nYour role:\nWhat would you need to see on the map?\n"
     },
-    "logos": {
-      "tag": "Coming soon",
-      "purpose": "A financial engine, fed by Orthanc Polis and Orthanc Solo, that helps a party decide where, how and when to invest.",
-      "features": [
+    "defence": {
+      "navTitle": "Defence",
+      "name": "Defence",
+      "tag": "Planned from 2028",
+      "promise": "See what a supply chain depends on.",
+      "summary": "Suppliers, infrastructure and public tenders, for defence companies and authorised institutions.",
+      "metaTitle": "Defence: suppliers, infrastructure and tenders",
+      "description": "Suppliers, infrastructure and public tenders on one map, for defence supply-chain companies and authorised institutions. Planned from 2028.",
+      "lead": "Suppliers, infrastructure and public tenders in the same view, with a source for every link. This sector follows politics and companies.",
+      "figAlt": "Diagram of a supply chain with three levels: several suppliers depend on the same one.",
+      "figCaption": "A supply chain on three levels. Highlighted: one supplier that several others depend on.",
+      "problemTitle": "Many suppliers, no shared map.",
+      "problemBody": "Supplier lists, company documents, tenders and infrastructure data are kept apart. It is hard to see where a programme relies on a single company, or on a single place.",
+      "fact": null,
+      "whoTitle": "Industry and authorised institutions.",
+      "who": [
         {
-          "title": "Where",
-          "body": "The territories where each euro of campaign budget counts most."
+          "title": "Defence suppliers",
+          "body": "Companies that need to know their own supply chain and the tenders ahead."
         },
         {
-          "title": "How",
-          "body": "How to split the budget across territories and activities."
+          "title": "Prime contractors",
+          "body": "Teams following many suppliers across several countries."
         },
         {
-          "title": "When",
-          "body": "When to spend across the electoral calendar."
-        },
-        {
-          "title": "One source",
-          "body": "Fed directly by the data in Orthanc Polis and Orthanc Solo."
+          "title": "Authorised institutions",
+          "body": "Public bodies that study industrial capacity and infrastructure."
         }
       ],
-      "link": "Join the Orthanc Logos waiting list",
-      "mailSubject": "Orthanc Logos: waiting list",
-      "alt": "Orthanc Logos teaser: a network of connected points in the shape of a brain."
-    },
-    "contact": {
-      "label": "Contact",
-      "title": "Talk to Orthanc.",
-      "lead": "Tell us your territory and your next election. We’ll build the demo around them.",
-      "demo": "Request a demo",
-      "demoSubject": "Orthanc demo request",
-      "demoBody": "Organisation:\nCountry and region:\nYour role:\nNext election (type and date):\nWhat would you like to see in the demo?\n",
-      "email": "Email us",
-      "emailSubject": "Enquiry: Orthanc Analytics",
-      "fallback": "Buttons not opening your email app? Write to {email}."
+      "buildTitle": "Suppliers, sites and tenders, connected.",
+      "modules": {
+        "polis": [
+          {
+            "title": "Supplier map",
+            "body": "Plants and warehouses from the client’s own supplier list, next to ports, railways and roads."
+          },
+          {
+            "title": "Strategic infrastructure",
+            "body": "Industrial, energy and logistics infrastructure from open data."
+          },
+          {
+            "title": "Change seen by satellite",
+            "body": "Images of the same place on different dates, with their source and limits stated."
+          }
+        ],
+        "logos": [
+          {
+            "title": "Public tenders",
+            "body": "European and national tenders, awards and framework agreements."
+          },
+          {
+            "title": "Supply-chain dependence",
+            "body": "Where a programme relies on one supplier, using the client’s own data."
+          },
+          {
+            "title": "Company and event links",
+            "body": "Acquisitions, contracts and rule changes, each linked to a document."
+          }
+        ],
+        "solo": [
+          {
+            "title": "Site inspections",
+            "body": "Checklists, documents and problems recorded during visits to facilities."
+          }
+        ]
+      },
+      "limits": [
+        "It uses only open sources and data the client is authorised to use.",
+        "It does not identify the hidden owners of a company. It shows documented links.",
+        "It does not plan operations or movements of armed forces."
+      ],
+      "contactTitle": "Tell us what you would need.",
+      "contactLead": "We are not taking on defence clients yet. If you work in this field, your experience can shape what we build. Please do not send classified or restricted information.",
+      "mailSubject": "Orthanc enquiry: defence",
+      "mailBody": "Organisation:\nCountry:\nYour role:\nWhat would you need to see on the map?\n"
     }
   },
   "moved": {

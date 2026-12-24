@@ -1,4 +1,5 @@
-import { btn, linkArrow, mailto, privacyNote, secHead, europeMap, italyMap } from '../components.mjs';
+import { SECTORS, arrow, btn, contactBand, linkArrow, mailto, privacyNote, secHead, europeMap } from '../components.mjs';
+import { sectorDrawing } from '../figures.mjs';
 
 const CITIES = [
   ['roma', 'Roma', '41.9028° N', '12.4964° E'], ['madrid', 'Madrid', '40.4168° N', '3.7038° W'],
@@ -9,7 +10,7 @@ const CITIES = [
   ['athina', 'Athína', '37.9838° N', '23.7275° E'], ['stockholm', 'Stockholm', '59.3293° N', '18.0686° E'],
 ];
 
-// The one page: what Orthanc does (hero), who it is built for, the three products and their features, contact.
+// What Orthanc is (hero), the four sectors, the three modules, the principles behind the data, contact.
 export default function home(c) {
   const t = c.t;
   const h = k => t(`home.${k}`);
@@ -34,98 +35,57 @@ export default function home(c) {
     </div>
   </section>`;
 
-  const builtFor = `<section class="sec" id="built-for" aria-labelledby="built-title">
-    <div class="wrap split">
-      ${secHead({ idx: '01', label: h('builtFor.label'), title: h('builtFor.title'), id: 'built-title' })}
-      <div>
-        <ul class="audience">
-          ${h('builtFor.audience').map(a => `<li class="audience__item"><h3 class="audience__title">${a.title}</h3><p>${a.body}</p></li>`).join('')}
-        </ul>
-        <p class="note">${h('builtFor.principle')}</p>
+  const sectors = `<section class="sec" id="sectors" aria-labelledby="sectors-title">
+    <div class="wrap">
+      ${secHead({ idx: '01', label: h('sectors.label'), title: h('sectors.title'), lead: h('sectors.lead'), id: 'sectors-title' })}
+      <ul class="sectors">
+        ${SECTORS.map(({ id }) => {
+          const s = k => t(`sectors.${id}.${k}`);
+          return `<li class="sector">
+          <div class="sector__fig" aria-hidden="true">${sectorDrawing(c, id)}</div>
+          <p class="sector__tag mono">${s('tag')}</p>
+          <h3 class="sector__name"><a href="${c.href(id)}">${s('name')}${arrow}</a></h3>
+          <p class="sector__body">${s('summary')}</p>
+        </li>`;
+        }).join('')}
+      </ul>
+    </div>
+  </section>`;
+
+  const platform = `<section class="sec" id="platform" aria-labelledby="platform-title">
+    <div class="wrap">
+      ${secHead({ idx: '02', label: h('platform.label'), title: h('platform.title'), lead: h('platform.lead'), id: 'platform-title' })}
+      <div class="plat">
+        ${h('platform.modules').map(m => `<article class="plat__item" id="${m.id}" aria-labelledby="${m.id}-title">
+          <p class="mono plat__tag">${m.tag}</p>
+          <h3 class="plat__name" id="${m.id}-title">${m.name}</h3>
+          <p class="plat__purpose">${m.purpose}</p>
+          <p>${m.body}</p>
+          ${m.link ? `${linkArrow(mailto(email, m.mailSubject), m.link)}${privacyNote(c)}` : ''}
+        </article>`).join('')}
       </div>
     </div>
   </section>`;
 
-  // Product visuals are shown at most 320 CSS px wide (280 px below 960 px).
-  const img = (src, w, h2, alt, { srcset = '', pos = 'center' } = {}) => `<img src="${c.asset(`img/${src}`)}"${srcset ? ` srcset="${srcset}" sizes="(min-width: 960px) 320px, 280px"` : ''} width="${w}" height="${h2}" alt="${c.attr(alt)}" loading="lazy" decoding="async" style="object-position:${pos}">`;
-
-  // One full-width row per product: name, status, purpose, link and visual on the left; features on the right.
-  const product = (id, name, { media, map = false, live = false, cta, caption = '' }) => {
-    const p = k => h(`${id}.${k}`);
-    return `<article class="mod" id="${id}" aria-labelledby="${id}-title">
-        <div class="mod__head">
-          <p class="mod__tag mono">${live ? '<span class="dot dot--live" aria-hidden="true"></span>' : ''}${p('tag')}</p>
-          <h3 class="mod__name" id="${id}-title">${name}</h3>
-          <p class="mod__purpose">${p('purpose')}</p>
-          <div class="mod__cta">${cta}</div>
-          <div class="mod__visual">
-            <div class="frame${map ? ' frame--map' : ''}">${media}</div>
-            ${caption ? `<p class="fig">${caption}</p>` : ''}
-          </div>
-        </div>
-        <div class="mod__body">
-          <ul class="feats" aria-label="${c.attr(`${h('software.featuresLabel')}: ${name}`)}">
-            ${p('features').map(f => `<li class="feat"><h4 class="feat__title">${f.title}</h4><p>${f.body}</p></li>`).join('')}
-          </ul>
-        </div>
-      </article>`;
-  };
-
-  const software = `<section class="sec sec--software" id="software" aria-labelledby="software-title">
-    <div class="wrap">
-      ${secHead({ idx: '02', label: h('software.label'), title: h('software.title'), id: 'software-title' })}
-      <div class="mods">
-        ${product('polis', 'Orthanc Polis', {
-          live: true,
-          map: true,
-          media: italyMap(c, { pins: false, alt: h('polis.alt') }),
-          cta: linkArrow('#contact', h('polis.link')),
-        })}
-        ${product('solo', 'Orthanc Solo', {
-          media: img('solo-wards-656.webp', 656, 492, h('solo.alt')),
-          caption: h('solo.caption'),
-          cta: linkArrow('#contact', h('solo.link')),
-        })}
-        ${product('logos', 'Orthanc Logos', {
-          media: img('logos-teaser-640.webp', 1024, 1024, h('logos.alt'), { pos: 'center 38%', srcset: `${c.asset('img/logos-teaser-640.webp')} 640w, ${c.asset('img/logos-teaser-1024.webp')} 1024w` }),
-          cta: `${linkArrow(mailto(email, h('logos.mailSubject')), h('logos.link'))}${privacyNote(c)}`,
-        })}
-      </div>
+  const principles = `<section class="sec" id="principles" aria-labelledby="principles-title">
+    <div class="wrap split">
+      ${secHead({ idx: '03', label: h('principles.label'), title: h('principles.title'), id: 'principles-title' })}
+      <ul class="audience">
+        ${h('principles.items').map(p => `<li class="audience__item"><h3 class="audience__title">${p.title}</h3><p>${p.body}</p></li>`).join('')}
+      </ul>
     </div>
   </section>`;
 
   const k = key => h(`contact.${key}`);
-  const contact = `<section class="band band--cta" id="contact" aria-labelledby="contact-title">
-    <div class="band__bg" aria-hidden="true"></div>
-    <div class="wrap band__in">
-      <p class="idx mono"><span class="idx__n">[03]</span> ${k('label')}</p>
-      <h2 class="h2" id="contact-title">${k('title')}</h2>
-      <p class="lead">${k('lead')}</p>
-      <div class="actions">
-        ${btn(mailto(email, k('demoSubject'), k('demoBody')), k('demo'))}
-        ${btn(mailto(email, k('emailSubject')), k('email'), 'ghost')}
-      </div>
-      <p class="note">${k('fallback').replace('{email}', `<a href="mailto:${email}">${c.esc(email)}</a>`)}</p>
-      ${privacyNote(c)}
-    </div>
-  </section>`;
-
-  const jsonld = [{
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: 'Orthanc Polis',
-    applicationCategory: 'BusinessApplication',
-    operatingSystem: 'Web',
-    description: c.strip(h('polis.purpose')),
-    url: `${c.abs('home')}#polis`,
-    inLanguage: 'it',
-    publisher: { '@id': `${c.site.siteUrl}/#organization` },
-  }];
+  const contact = contactBand(c, {
+    idx: '04', label: k('label'), title: k('title'), lead: k('lead'),
+    primary: { href: mailto(email, k('demoSubject'), k('demoBody')), text: k('demo') },
+    secondary: { href: mailto(email, k('emailSubject')), text: k('email') },
+  });
 
   return {
     title: h('meta.title'),
     description: h('meta.description'),
-    body: [hero, builtFor, software, contact].join('\n'),
-    jsonld,
+    body: [hero, sectors, platform, principles, contact].join('\n'),
   };
 }

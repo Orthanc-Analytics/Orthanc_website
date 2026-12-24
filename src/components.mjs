@@ -11,13 +11,23 @@ export function linkArrow(href, text, attrs = '') {
 }
 
 // Link to a section of the home page: a plain fragment on the home page itself, so the browser scrolls
-// without reloading; a relative link to the home page from the legal pages.
+// without reloading; a relative link to the home page from every other page.
 export function section(c, hash) {
   return c.page.id === 'home' ? `#${hash}` : c.href('home', { hash });
 }
 
-// The three products, in the order of the home page. Product names are the same in both languages.
-export const PRODUCTS = [['polis', 'Orthanc Polis', 'Polis'], ['solo', 'Orthanc Solo', 'Solo'], ['logos', 'Orthanc Logos', 'Logos']];
+// The four sectors, in the order we work on them. Each has its own page (src/pages/sector.mjs) and its copy
+// under `sectors.<id>`. `later` marks the sectors that are planned: their pages invite an email, not a demo.
+export const SECTORS = [
+  { id: 'political' },
+  { id: 'corporate' },
+  { id: 'security', later: true },
+  { id: 'defence', later: true },
+];
+export const sectorOf = c => SECTORS.find(s => s.id === c.page.id);
+
+// The three modules, in the order of the home page. Their names are the same in both languages.
+export const PRODUCTS = [['polis', 'Orthanc Polis'], ['logos', 'Orthanc Logos'], ['solo', 'Orthanc Solo']];
 
 export function mailto(email, subject, body = '') {
   const q = [`subject=${encodeURIComponent(subject)}`];
@@ -61,6 +71,25 @@ export function italyMap(c, { pins = true, caption = '', className = '', alt } =
     </div>
     ${caption ? `<figcaption class="fig">${caption}</figcaption>` : ''}
   </figure>`;
+}
+
+// Contact band that closes the home page and every sector page. `primary` and `secondary` are { href, text }.
+export function contactBand(c, { idx, label, title, lead, primary, secondary }) {
+  const email = c.site.company.email;
+  return `<section class="band band--cta" id="contact" aria-labelledby="contact-title">
+    <div class="band__bg" aria-hidden="true"></div>
+    <div class="wrap band__in">
+      <p class="idx mono"><span class="idx__n">[${idx}]</span> ${label}</p>
+      <h2 class="h2" id="contact-title">${title}</h2>
+      <p class="lead">${lead}</p>
+      <div class="actions">
+        ${btn(primary.href, primary.text)}
+        ${secondary ? btn(secondary.href, secondary.text, 'ghost') : ''}
+      </div>
+      <p class="note">${c.t('home.contact.fallback').replace('{email}', `<a href="mailto:${email}">${c.esc(email)}</a>`)}</p>
+      ${privacyNote(c)}
+    </div>
+  </section>`;
 }
 
 export function fmtDate(c, ymd) {

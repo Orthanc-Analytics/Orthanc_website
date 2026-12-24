@@ -31,5 +31,5 @@ The best website copy answers the questions customers actually ask. Use this gui
 ## After the interviews
 
 - Group the questions by theme and frequency.
-- Update the **product features** (`home.polis.features`, `home.solo.features`, `home.logos.features`) in the customers' own words.
+- Update the **sector pages** (`sectors.*` in both language files) in the customers' own words.
 - Re-check every claim against the brand kit's "words to avoid" table.

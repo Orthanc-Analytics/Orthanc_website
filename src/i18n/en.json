@@ -53,9 +53,8 @@
     "mailNoteLink": "how we process personal data"
   },
   "maps": {
-    "europeAlt": "Dot map of Europe.",
-    "europeCaption": "<span class=\"mono\">Fig. 01</span> White: Italy, where we start. Grey: other European countries.",
-    "italyAlt": "Dot map of Italy with the 20 regional capitals marked."
+    "italyAlt": "Dot map of Italy with the 20 regional capitals marked.",
+    "europeCaption": "<span class=\"mono\">Fig. 01</span> White: Italy, where we start. Grey: other European countries."
   },
   "home": {
     "meta": {
@@ -66,10 +65,12 @@
       "eyebrow": "In development · Italy first · Built for Europe",
       "title": "Territorial intelligence for Europe.",
       "lead": "Orthanc brings places, money, rules and field work onto one map, and shows the source of every figure.",
-      "tickerPause": "Pause",
-      "tickerPlay": "Play",
-      "tickerPauseLabel": "Pause the map animation",
-      "tickerPlayLabel": "Play the map animation"
+      "filmCaption": "Europe at night, drawn from real satellite measurements. Not a view of our software.",
+      "filmCredits": "Image credits",
+      "filmPause": "Pause",
+      "filmPlay": "Play",
+      "filmPauseLabel": "Pause the background video",
+      "filmPlayLabel": "Play the background video"
     },
     "sectors": {
       "label": "Sectors",

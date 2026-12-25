@@ -43,21 +43,6 @@ export function secHead({ idx, label, title, lead, id, level = 2 }) {
   </header>`;
 }
 
-export function europeMap(c, { pins = true, caption = true, className = '' } = {}) {
-  const m = c.content.maps.europe;
-  const pinHtml = pins
-    ? Object.entries(m.markers).map(([k, p]) =>
-        `<span class="pin" data-city="${k}" style="--x:${p.x}%;--y:${p.y}%"></span>`).join('')
-    : '';
-  return `<figure class="map ${className}">
-    <div class="map__box" style="aspect-ratio:${m.width}/${m.height}">
-      <img src="${c.asset('img/europe-dots.svg')}" width="${m.width}" height="${m.height}" alt="${c.attr(c.t('maps.europeAlt'))}" decoding="async">
-      ${pinHtml}
-    </div>
-    ${caption ? `<figcaption class="fig">${c.t('maps.europeCaption')}</figcaption>` : ''}
-  </figure>`;
-}
-
 export function italyMap(c, { pins = true, caption = '', className = '', alt } = {}) {
   const m = c.content.maps.italy;
   const pinHtml = pins

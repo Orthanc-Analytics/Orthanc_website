@@ -1,4 +1,4 @@
-import { PRODUCTS, SECTORS, founderNames, operatorBlock, section, sectorOf } from './components.mjs';
+import { PRODUCTS, SECTORS, operatorBlock, section, sectorOf } from './components.mjs';
 
 // Inline logo mark (same geometry as src/assets/brand/orthanc-mark.svg).
 export function mark(className = '') {
@@ -51,7 +51,6 @@ function footer(c) {
       <h2 class="ftr__h mono">${title}</h2>
       <ul>${links.map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul>
     </div>`;
-  const year = new Date().getUTCFullYear();
   const social = Object.entries(c.site.social).filter(([, v]) => v);
   return `<footer class="ftr">
   <div class="wrap">
@@ -78,7 +77,7 @@ function footer(c) {
     </div>
     ${POST_INCORPORATION_FOOTER}
     <div class="ftr__bottom">
-      <p>© ${year} ${founderNames(c, { list: true })}</p>
+      <p>${c.esc(c.site.brandName)}™</p>
       <p><a href="${c.href('cookies')}">${f('noCookies')}</a> · ${f('mapData')}</p>
       ${langSwitch(c, 'footer')}
     </div>

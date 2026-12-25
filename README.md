@@ -52,7 +52,7 @@ The legal information on the site follows the *Orthanc Analytics website legal i
 
 **Stage 2: after incorporation.**
 - Footer: replace the founders block with the company details. The template is kept as an HTML comment in every footer (`POST_INCORPORATION_FOOTER` in `src/layout.mjs`). The VAT number must appear on the home page. Write “i.v.” only if the share capital is fully paid.
-- Copyright: `© <year> Orthanc Analytics S.r.l.` (`src/layout.mjs`). Remove “company in formation” / “società in costituzione” (`common.operator` in `src/i18n/*.json`).
+- Trademark: the footer shows “Orthanc Analytics™” (`src/layout.mjs`). Use ® only once UIBM has granted the mark. Remove “company in formation” / “società in costituzione” (`common.operator` in `src/i18n/*.json`).
 - Privacy policy and terms: the company becomes the controller and the operator (`src/legal/privacy.*`, `src/legal/terms.*`). Tell the people who have already written to you.
 - Hosting: GitHub Pages’ terms exclude sites used to run a commercial software-as-a-service business. Move to your own domain and hosting, then update the privacy and cookie policies.
 

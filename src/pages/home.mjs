@@ -1,23 +1,23 @@
-import { SECTORS, arrow, btn, contactBand, linkArrow, mailto, privacyNote, secHead, europeMap } from '../components.mjs';
+import { SECTORS, arrow, btn, contactBand, linkArrow, mailto, privacyNote, secHead } from '../components.mjs';
 import { sectorDrawing } from '../figures.mjs';
-
-const CITIES = [
-  ['roma', 'Roma', '41.9028° N', '12.4964° E'], ['madrid', 'Madrid', '40.4168° N', '3.7038° W'],
-  ['paris', 'Paris', '48.8566° N', '2.3522° E'], ['berlin', 'Berlin', '52.5200° N', '13.4050° E'],
-  ['warszawa', 'Warszawa', '52.2297° N', '21.0122° E'], ['budapest', 'Budapest', '47.4979° N', '19.0402° E'],
-  ['wien', 'Wien', '48.2082° N', '16.3738° E'], ['lisboa', 'Lisboa', '38.7223° N', '9.1393° W'],
-  ['bruxelles', 'Bruxelles', '50.8503° N', '4.3517° E'], ['praha', 'Praha', '50.0755° N', '14.4378° E'],
-  ['athina', 'Athína', '37.9838° N', '23.7275° E'], ['stockholm', 'Stockholm', '59.3293° N', '18.0686° E'],
-];
 
 // What Orthanc is (hero), the four sectors, the three modules, the principles behind the data, contact.
 export default function home(c) {
   const t = c.t;
   const h = k => t(`home.${k}`);
   const email = c.site.company.email;
-  const [first] = CITIES;
 
+  // Background film: Europe at night, rendered from satellite data (docs/brand-kit.md, section 7).
+  // The page ships the still image; main.js adds the film unless the visitor asked for less motion or less data.
+  const film = rel => c.asset(`video/${rel}`);
   const hero = `<section class="hero hero--home" aria-labelledby="hero-title">
+    <div class="film" data-film>
+      <picture>
+        <source media="(max-width: 767px)" srcset="${film('europe-night-phone.webp')}">
+        <img class="film__still" src="${film('europe-night-desktop.webp')}" width="1600" height="900" alt="" fetchpriority="high">
+      </picture>
+      <video class="film__video" data-film-video data-src-desktop="${film('europe-night-desktop.mp4')}" data-src-phone="${film('europe-night-phone.mp4')}" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" hidden></video>
+    </div>
     <div class="wrap hero__grid">
       <div class="hero__copy">
         <p class="eyebrow mono">${h('hero.eyebrow')}</p>
@@ -25,13 +25,10 @@ export default function home(c) {
         <p class="lead hero__lead">${h('hero.lead')}</p>
         <div class="actions">${btn('#contact', t('common.cta.demo'))}</div>
       </div>
-      <div class="hero__visual">
-        ${europeMap(c, { className: 'map--hero' })}
-        <div class="ticker" data-ticker='${JSON.stringify(CITIES.map(([k, n, la, lo]) => [k, n.toUpperCase(), `${la} · ${lo}`]))}'>
-          <p class="ticker__text mono" aria-hidden="true"><span class="ticker__dot"></span><span class="ticker__city" data-ticker-city>${first[1].toUpperCase()}</span><span class="ticker__coord" data-ticker-coord>${first[2]} · ${first[3]}</span></p>
-          <button type="button" class="ticker__btn mono" data-ticker-toggle hidden data-label-pause="${c.attr(h('hero.tickerPause'))}" data-label-play="${c.attr(h('hero.tickerPlay'))}" data-aria-pause="${c.attr(h('hero.tickerPauseLabel'))}" data-aria-play="${c.attr(h('hero.tickerPlayLabel'))}" aria-label="${c.attr(h('hero.tickerPauseLabel'))}">${h('hero.tickerPause')}</button>
-        </div>
-      </div>
+    </div>
+    <div class="wrap film__bar">
+      <p class="film__cap">${h('hero.filmCaption')} <a href="${c.href('terms', { hash: c.lang === 'it' ? 'proprieta-intellettuale' : 'ip' })}">${h('hero.filmCredits')}</a></p>
+      <button type="button" class="film__btn mono" data-film-toggle hidden data-label-pause="${c.attr(h('hero.filmPause'))}" data-label-play="${c.attr(h('hero.filmPlay'))}" data-aria-pause="${c.attr(h('hero.filmPauseLabel'))}" data-aria-play="${c.attr(h('hero.filmPlayLabel'))}"></button>
     </div>
   </section>`;
 

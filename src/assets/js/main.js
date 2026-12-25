@@ -1,5 +1,5 @@
 // Orthanc Analytics: progressive enhancements. The site works without this file:
-// the menu links stay visible, the hero map stays still and nothing animates.
+// the menu links stay visible, the hero shows a still image and nothing animates.
 (() => {
   const d = document;
   const html = d.documentElement;
@@ -34,47 +34,43 @@
     window.matchMedia('(min-width: 960px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
   }
 
-  // ---------------------------------------------------------------- hero ticker (European capitals)
-  const ticker = d.querySelector('[data-ticker]');
-  if (ticker) {
-    let cities = [];
-    try { cities = JSON.parse(ticker.dataset.ticker); } catch (e) { cities = []; }
-    const cityEl = ticker.querySelector('[data-ticker-city]');
-    const coordEl = ticker.querySelector('[data-ticker-coord]');
-    const toggle = ticker.querySelector('[data-ticker-toggle]');
-    const pins = Array.from(d.querySelectorAll('.map--hero .pin'));
-    let i = 0;
-    let timer = null;
+  // ---------------------------------------------------------------- hero film (Europe at night)
+  // The film loads after the page, and only starts by itself when the visitor has not asked
+  // for less motion or less data. The button always works, so those visitors can still play it.
+  const film = d.querySelector('[data-film]');
+  const video = film && film.querySelector('[data-film-video]');
+  const filmBtn = d.querySelector('[data-film-toggle]');
+  if (video && filmBtn && video.canPlayType('video/mp4')) {
+    const saveData = Boolean(navigator.connection && navigator.connection.saveData);
+    let wanted = !reduceMotion.matches && !saveData;
+    let onScreen = true;
 
-    const show = () => {
-      const [key, name, coord] = cities[i];
-      cityEl.textContent = name;
-      coordEl.textContent = coord;
-      pins.forEach((p) => p.classList.toggle('is-on', p.dataset.city === key));
+    const label = () => {
+      filmBtn.textContent = wanted ? filmBtn.dataset.labelPause : filmBtn.dataset.labelPlay;
+      filmBtn.setAttribute('aria-label', wanted ? filmBtn.dataset.ariaPause : filmBtn.dataset.ariaPlay);
     };
-    const play = () => {
-      if (timer || cities.length < 2) return;
-      timer = window.setInterval(() => { i = (i + 1) % cities.length; show(); }, 2800);
-      toggle.textContent = toggle.dataset.labelPause;
-      toggle.setAttribute('aria-label', toggle.dataset.ariaPause);
-    };
-    const pause = () => {
-      window.clearInterval(timer);
-      timer = null;
-      toggle.textContent = toggle.dataset.labelPlay;
-      toggle.setAttribute('aria-label', toggle.dataset.ariaPlay);
+    const sync = () => {
+      if (!wanted || !onScreen || d.hidden) { video.pause(); return; }
+      if (!video.src) {
+        video.src = window.matchMedia('(max-width: 767px)').matches ? video.dataset.srcPhone : video.dataset.srcDesktop;
+        video.hidden = false;
+      }
+      const started = video.play();
+      // Some phones block autoplay in low-power mode: keep the still image and offer the button.
+      if (started) started.catch((e) => { if (e.name === 'NotAllowedError') { wanted = false; label(); } });
     };
 
-    if (cities.length && cityEl && coordEl && toggle) {
-      show();
-      toggle.hidden = false;
-      toggle.addEventListener('click', () => (timer ? pause() : play()));
-      if (reduceMotion.matches) pause(); else play();
-      d.addEventListener('visibilitychange', () => {
-        if (d.hidden && timer) { window.clearInterval(timer); timer = null; ticker.dataset.wasPlaying = '1'; }
-        else if (!d.hidden && ticker.dataset.wasPlaying) { delete ticker.dataset.wasPlaying; play(); }
-      });
+    video.muted = true;
+    video.addEventListener('playing', () => film.classList.add('is-playing'), { once: true });
+    filmBtn.addEventListener('click', () => { wanted = !wanted; label(); sync(); });
+    reduceMotion.addEventListener('change', (e) => { if (e.matches) { wanted = false; label(); sync(); } });
+    d.addEventListener('visibilitychange', sync);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; sync(); }).observe(film);
     }
+    label();
+    filmBtn.hidden = false;
+    if (d.readyState === 'complete') sync(); else window.addEventListener('load', sync, { once: true });
   }
 
   // ---------------------------------------------------------------- reveal on scroll

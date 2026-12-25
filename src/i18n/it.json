@@ -53,9 +53,8 @@
     "mailNoteLink": "trattamento dei dati personali"
   },
   "maps": {
-    "europeAlt": "Mappa a punti dell’Europa.",
-    "europeCaption": "<span class=\"mono\">Fig. 01</span> Bianco: l’Italia, da dove partiamo. Grigio: altri paesi europei.",
-    "italyAlt": "Mappa a punti dell’Italia con i 20 capoluoghi di regione."
+    "italyAlt": "Mappa a punti dell’Italia con i 20 capoluoghi di regione.",
+    "europeCaption": "<span class=\"mono\">Fig. 01</span> Bianco: l’Italia, da dove partiamo. Grigio: altri paesi europei."
   },
   "home": {
     "meta": {
@@ -66,10 +65,12 @@
       "eyebrow": "In sviluppo · Prima l’Italia · Progettato per l’Europa",
       "title": "Intelligence territoriale per l’Europa.",
       "lead": "Orthanc riunisce luoghi, denaro, regole e lavoro sul campo in una sola mappa, e mostra la fonte di ogni dato.",
-      "tickerPause": "Pausa",
-      "tickerPlay": "Riproduci",
-      "tickerPauseLabel": "Metti in pausa l’animazione della mappa",
-      "tickerPlayLabel": "Riproduci l’animazione della mappa"
+      "filmCaption": "L’Europa di notte, ricostruita da misure satellitari reali. Non è una schermata del nostro software.",
+      "filmCredits": "Crediti delle immagini",
+      "filmPause": "Pausa",
+      "filmPlay": "Riproduci",
+      "filmPauseLabel": "Metti in pausa il video di sfondo",
+      "filmPlayLabel": "Riproduci il video di sfondo"
     },
     "sectors": {
       "label": "Settori",

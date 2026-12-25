@@ -83,11 +83,10 @@ export function fmtDate(c, ymd) {
     .format(new Date(Date.UTC(y, m - 1, d)));
 }
 
-// The founders' names: "A and B" / "A e B" in prose, "A, B" for the copyright line.
+// The founders' names: "A and B" / "A e B".
 // A missing name shows as a placeholder ([NAME 1] / [NOME 1]).
-export function founderNames(c, { list = false } = {}) {
+export function founderNames(c) {
   const names = c.site.company.founders.map((n, i) => c.ph(n, 'common.placeholders.founder', { n: i + 1 }));
-  if (list) return names.join(', ');
   return new Intl.ListFormat(c.lang === 'it' ? 'it' : 'en-GB', { style: 'long', type: 'conjunction' }).format(names);
 }
 

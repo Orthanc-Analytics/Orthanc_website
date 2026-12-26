@@ -264,7 +264,7 @@
       "promise": "Approved is not built.",
       "summary": "Conditions, deadlines, costs and contractors for every site, for energy, utilities and infrastructure.",
       "metaTitle": "Corporate: from approval to a working site",
-      "description": "Permit conditions, deadlines, costs and contractors for every site on one map. In development for renewables and batteries, multi-utilities and infrastructure.",
+      "description": "Permit conditions, deadlines, costs and contractors for every site on one map. In development for energy, multi-utilities, infrastructure, data centres and ports.",
       "lead": "After a project is approved, conditions, deadlines, costs and contractors still have to come together. We are building Orthanc to keep them on one map, with one aim: fewer delays before the site is working.",
       "figAlt": "Diagram of a site schedule: work phases between approval and a working site, with one deadline marked as at risk.",
       "figCaption": "From approval (left) to a working site (right). The ring marks a deadline at risk.",
@@ -291,8 +291,16 @@
           "body": "Transport and grid operators managing long works in many lots."
         },
         {
-          "title": "Segments we are still studying",
-          "body": "Data centres, ports and logistics hubs, nuclear, and infrastructure funds. If you work in one of these, tell us what slows you down."
+          "title": "Data centres",
+          "body": "Companies building new sites that depend on permits, grid connections and many contractors."
+        },
+        {
+          "title": "Ports and logistics hubs",
+          "body": "Port authorities and developers of ports, logistics hubs and freight villages."
+        },
+        {
+          "title": "Nuclear",
+          "body": "Developers of new plants, with long permitting and construction phases."
         }
       ],
       "buildTitle": "Every site, from permit to opening.",

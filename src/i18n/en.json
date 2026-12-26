@@ -75,7 +75,8 @@
     "sectors": {
       "label": "Sectors",
       "title": "One system, four sectors.",
-      "lead": "We are building for politics and companies first. Security and defence follow, planned from 2028."
+      "lead": "We are building for politics and companies first. Security and defence follow, planned from 2028.",
+      "photoCredits": "Photo credits"
     },
     "platform": {
       "label": "Platform",

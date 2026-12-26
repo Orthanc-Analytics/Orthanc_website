@@ -39,8 +39,7 @@ function chain() {
 
 const DRAW = { corporate: schedule, security: events, defence: chain };
 
-// The drawing alone (home page: decorative, next to the sector's name).
-export function sectorDrawing(c, id) {
+function sectorDrawing(c, id) {
   return id === 'political' ? italyMap(c, { alt: '', className: 'map--fit' }) : DRAW[id]();
 }
 

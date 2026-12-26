@@ -1,5 +1,4 @@
 import { SECTORS, arrow, btn, contactBand, linkArrow, mailto, privacyNote, secHead } from '../components.mjs';
-import { sectorDrawing } from '../figures.mjs';
 
 // What Orthanc is (hero), the four sectors, the three modules, the principles behind the data, contact.
 export default function home(c) {
@@ -39,13 +38,14 @@ export default function home(c) {
         ${SECTORS.map(({ id }) => {
           const s = k => t(`sectors.${id}.${k}`);
           return `<li class="sector">
-          <div class="sector__fig" aria-hidden="true">${sectorDrawing(c, id)}</div>
+          <img class="sector__img sector__img--${id}" src="${c.asset(`img/sector-${id}.webp`)}" width="960" height="686" alt="" loading="lazy" decoding="async">
           <p class="sector__tag mono">${s('tag')}</p>
           <h3 class="sector__name"><a href="${c.href(id)}">${s('name')}${arrow}</a></h3>
           <p class="sector__body">${s('summary')}</p>
         </li>`;
         }).join('')}
       </ul>
+      <p class="sectors__credit"><a href="${c.href('terms', { hash: c.lang === 'it' ? 'proprieta-intellettuale' : 'ip' })}">${h('sectors.photoCredits')}</a></p>
     </div>
   </section>`;
 

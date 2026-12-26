@@ -264,7 +264,7 @@
       "promise": "Approvato non vuol dire costruito.",
       "summary": "Prescrizioni, scadenze, costi e appaltatori di ogni sito, per energia, multiutility e infrastrutture.",
       "metaTitle": "Aziende: dal via libera al sito in funzione",
-      "description": "Prescrizioni, scadenze, costi e appaltatori di ogni sito su una sola mappa. In sviluppo per rinnovabili e batterie, multiutility e infrastrutture.",
+      "description": "Prescrizioni, scadenze, costi e appaltatori di ogni sito su una sola mappa. In sviluppo per energia, multiutility, infrastrutture, data center e porti.",
       "lead": "Dopo il via libera restano da far combaciare prescrizioni, scadenze, costi e appaltatori. Stiamo costruendo Orthanc per tenerli su una sola mappa, con un obiettivo: meno ritardi prima che il sito entri in funzione.",
       "figAlt": "Schema del cronoprogramma di un sito: le fasi di lavoro tra il via libera e l’entrata in funzione, con una scadenza segnalata a rischio.",
       "figCaption": "Dal via libera (a sinistra) al sito in funzione (a destra). Il cerchio segnala una scadenza a rischio.",
@@ -291,8 +291,16 @@
           "body": "Gestori di trasporti e di reti con opere lunghe, divise in molti lotti."
         },
         {
-          "title": "Segmenti che stiamo ancora studiando",
-          "body": "Data center, porti e hub logistici, nucleare e fondi infrastrutturali. Se lavori in uno di questi, raccontaci che cosa ti rallenta."
+          "title": "Data center",
+          "body": "Aziende che costruiscono nuovi siti, legati a permessi, allacci alla rete e molti appaltatori."
+        },
+        {
+          "title": "Porti e hub logistici",
+          "body": "Autorità portuali e sviluppatori di porti, hub logistici e interporti."
+        },
+        {
+          "title": "Nucleare",
+          "body": "Sviluppatori di nuovi impianti, con fasi lunghe di autorizzazione e costruzione."
         }
       ],
       "buildTitle": "Ogni sito, dal permesso all’apertura.",

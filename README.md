@@ -86,7 +86,7 @@ The sector diagrams are drawn in code (`src/figures.mjs`), carry no text and are
 
 **Pages source must stay on "GitHub Actions"** (*Settings → Pages → Build and deployment → Source*). If it is switched to *Deploy from a branch*, GitHub also runs its own branch build on every push; that build has no `index.html` to publish, so it replaces the website with this README.
 
-**Custom domain:** configure it in the repository's *Settings → Pages* (with Actions-based deployment no `CNAME` file is needed) and set `siteUrl` in `src/config/site.json` to the new address. With a custom domain, `robots.txt` and `sitemap.xml` sit at the domain root, where search engines look for them.
+**Custom domain:** the site's address is `orthancanalytics.com`, set in the repository's *Settings → Pages* (with Actions-based deployment no `CNAME` file is needed) and in `siteUrl` in `src/config/site.json`; the two must match. GitHub Pages accepts one custom domain per site, so `orthancanalytics.eu` is forwarded to the `.com` at the domain provider. With a custom domain, `robots.txt` and `sitemap.xml` sit at the domain root, where search engines look for them.
 
 ## Pre-launch checklist
 
@@ -95,7 +95,6 @@ The sector diagrams are drawn in code (`src/figures.mjs`), carry no text and are
 - [ ] Confirm the 24-month retention period for emails and the 30-day accessibility reply target
 - [ ] Confirm the planned features of each sector (`sectors.*.modules`)
 - [ ] Replace the redrawn logo with the original vector if available (`src/assets/brand/orthanc-mark.svg`, then `npm run images`)
-- [ ] Decide on a custom domain and update `siteUrl`
 - [ ] Interview the team with `docs/stakeholder-questions.md` and refresh the copy
 
 ## Accessibility and privacy by design

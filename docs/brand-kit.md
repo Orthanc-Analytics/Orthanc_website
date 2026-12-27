@@ -8,7 +8,7 @@ The reference for anyone writing, designing or updating the website (and, later,
 
 **Positioning.** Territorial intelligence for Europe, built on verifiable data. In development, Italy first. Four sectors on one system: political and corporate now, security and defence planned from 2028.
 
-**Each sector speaks for itself.** The home page is sector-neutral. The political positioning (right-wing parties, campaigns and political groups) appears only on the political page, so a company or a public body never has to read it first.
+**Each sector speaks for itself.** The home page is sector-neutral. The political page says "parties", with no political side (Leo, 27 December 2026).
 
 **Core line.** *We analyse places, not people.* / *Analizziamo territori, non persone.*
 Territorial intelligence from public aggregate data, with no voter files and no individual profiles. This is both an ethical position and the product's fit with EU rules (GDPR, Regulation (EU) 2024/900 on political advertising).

@@ -167,7 +167,7 @@
       "promise": "Know the territory before the vote.",
       "summary": "Past results, seat scenarios, campaign finance and field teams, for parties and political groups.",
       "metaTitle": "Political: electoral and territorial intelligence",
-      "description": "Electoral history, territorial priorities, seat scenarios, campaign finance and field teams on one map. In development for right-wing parties and political groups in Europe.",
+      "description": "Electoral history, territorial priorities, seat scenarios, campaign finance and field teams on one map. In development for parties and political groups in Europe.",
       "lead": "Past results, seat scenarios, campaign finance and field teams on one map, from the whole country down to each municipality.",
       "figAlt": "Dot map of Italy with the 20 regional capitals marked.",
       "figCaption": "Italy, the first country covered. Marked: the 20 regional capitals.",
@@ -179,7 +179,7 @@
         "source": "Law 180/2026, in Il Sole 24 Ore",
         "url": "https://en.ilsole24ore.com/art/new-electoral-law-in-force-majority-bonus-preferential-votes-and-the-prime-ministerial-candidate-what-you-need-to-know-AJPzLztB"
       },
-      "whoTitle": "Right-wing parties, campaigns and political groups.",
+      "whoTitle": "Parties, campaigns and political groups.",
       "who": [
         {
           "title": "Party headquarters",

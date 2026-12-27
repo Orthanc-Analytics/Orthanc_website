@@ -167,7 +167,7 @@
       "promise": "Conosci il territorio prima del voto.",
       "summary": "Risultati storici, scenari sui seggi, conti della campagna e squadre sul campo, per partiti e gruppi politici.",
       "metaTitle": "Politica: intelligence elettorale e territoriale",
-      "description": "Storico elettorale, priorità territoriali, scenari sui seggi, conti della campagna e squadre su una sola mappa. In sviluppo per partiti e gruppi politici di destra in Europa.",
+      "description": "Storico elettorale, priorità territoriali, scenari sui seggi, conti della campagna e squadre su una sola mappa. In sviluppo per partiti e gruppi politici in Europa.",
       "lead": "Risultati storici, scenari sui seggi, conti della campagna e squadre sul campo in una sola mappa, dall’intero paese a ogni comune.",
       "figAlt": "Mappa a punti dell’Italia con i 20 capoluoghi di regione.",
       "figCaption": "L’Italia, il primo paese coperto. In evidenza: i 20 capoluoghi di regione.",
@@ -179,7 +179,7 @@
         "source": "Legge 180/2026, su Il Sole 24 Ore (in inglese)",
         "url": "https://en.ilsole24ore.com/art/new-electoral-law-in-force-majority-bonus-preferential-votes-and-the-prime-ministerial-candidate-what-you-need-to-know-AJPzLztB"
       },
-      "whoTitle": "Partiti, campagne e gruppi politici di destra.",
+      "whoTitle": "Partiti, campagne e gruppi politici.",
       "who": [
         {
           "title": "Sedi di partito",

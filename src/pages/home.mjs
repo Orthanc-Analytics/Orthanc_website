@@ -19,7 +19,6 @@ export default function home(c) {
     </div>
     <div class="wrap hero__grid">
       <div class="hero__copy">
-        <p class="eyebrow mono">${h('hero.eyebrow')}</p>
         <h1 class="h1" id="hero-title">${h('hero.title')}</h1>
         <p class="lead hero__lead">${h('hero.lead')}</p>
         <div class="actions">${btn('#contact', t('common.cta.demo'))}</div>

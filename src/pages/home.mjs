@@ -21,7 +21,7 @@ export default function home(c) {
       <div class="hero__copy">
         <h1 class="h1" id="hero-title">${h('hero.title')}</h1>
         <p class="lead hero__lead">${h('hero.lead')}</p>
-        <div class="actions">${btn('#contact', t('common.cta.demo'))}</div>
+        ${email ? `<div class="actions">${btn('#contact', t('common.cta.email'))}</div>` : ''}
       </div>
     </div>
     <div class="wrap film__bar">
@@ -57,7 +57,7 @@ export default function home(c) {
           <h3 class="plat__name" id="${m.id}-title">${m.name}</h3>
           <p class="plat__purpose">${m.purpose}</p>
           <p>${m.body}</p>
-          ${m.link ? `${linkArrow(mailto(email, m.mailSubject), m.link)}${privacyNote(c)}` : ''}
+          ${m.link && email ? `${linkArrow(mailto(email, m.mailSubject), m.link)}${privacyNote(c)}` : ''}
         </article>`).join('')}
       </div>
     </div>
@@ -75,8 +75,7 @@ export default function home(c) {
   const k = key => h(`contact.${key}`);
   const contact = contactBand(c, {
     idx: '04', label: k('label'), title: k('title'), lead: k('lead'),
-    primary: { href: mailto(email, k('demoSubject'), k('demoBody')), text: k('demo') },
-    secondary: { href: mailto(email, k('emailSubject')), text: k('email') },
+    primary: { href: mailto(email, k('mailSubject'), k('mailBody')), text: t('common.cta.email') },
   });
 
   return {

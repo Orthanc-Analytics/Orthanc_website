@@ -36,5 +36,5 @@
 <p>We may change these terms. The version in force is the one published on this page, with the date shown at the top.</p>
 
 <h2 id="contact">10. Contact</h2>
-<p>{{founders}}, {{address}}. Email: {{email}}.</p>
-{{mailNote}}
+<p>{{founders}}, {{address}}. {{#hasEmail}}Email: {{email}}.{{/hasEmail}}{{#noEmail}}We will publish an email address here as soon as it is active.{{/noEmail}}</p>
+{{#hasEmail}}{{mailNote}}{{/hasEmail}}

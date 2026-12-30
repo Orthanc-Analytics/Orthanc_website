@@ -17,7 +17,7 @@ export function section(c, hash) {
 }
 
 // The four sectors, in the order we work on them. Each has its own page (src/pages/sector.mjs) and its copy
-// under `sectors.<id>`. `later` marks the sectors that are planned: their pages invite an email, not a demo.
+// under `sectors.<id>`. `later` marks the sectors that are planned: their pages say so.
 export const SECTORS = [
   { id: 'political' },
   { id: 'corporate' },
@@ -58,9 +58,11 @@ export function italyMap(c, { pins = true, caption = '', className = '', alt } =
   </figure>`;
 }
 
-// Contact band that closes the home page and every sector page. `primary` and `secondary` are { href, text }.
-export function contactBand(c, { idx, label, title, lead, primary, secondary }) {
+// Contact band that closes the home page and every sector page. `primary` is { href, text }.
+// While company.email is not set there is no way to write to us, so the band is left out.
+export function contactBand(c, { idx, label, title, lead, primary }) {
   const email = c.site.company.email;
+  if (!email) return '';
   return `<section class="band band--cta" id="contact" aria-labelledby="contact-title">
     <div class="band__bg" aria-hidden="true"></div>
     <div class="wrap band__in">
@@ -69,7 +71,6 @@ export function contactBand(c, { idx, label, title, lead, primary, secondary }) 
       <p class="lead">${lead}</p>
       <div class="actions">
         ${btn(primary.href, primary.text)}
-        ${secondary ? btn(secondary.href, secondary.text, 'ghost') : ''}
       </div>
       <p class="note">${c.t('home.contact.fallback').replace('{email}', `<a href="mailto:${email}">${c.esc(email)}</a>`)}</p>
       ${privacyNote(c)}
@@ -102,14 +103,14 @@ export function location(c) {
   return `${address ? `${c.esc(address)}, ` : ''}${c.t('common.operator.city')}`;
 }
 
-// Who runs the site before incorporation (footer of every page): founders, address, email.
+// Who runs the site before incorporation (footer of every page): founders, address, and the email once it is set.
 export function operatorBlock(c) {
   const co = c.site.company;
-  const email = `<a href="mailto:${co.email}">${c.esc(co.email)}</a>`;
+  const email = co.email ? ` · <a href="mailto:${co.email}">${c.esc(co.email)}</a>` : '';
   return `<div class="who">
     <p class="who__line">${c.t('common.operator.who', { founders: founderNames(c) })}</p>
-    <p class="who__addr">${location(c)} · ${email}</p>
-    ${privacyNote(c)}
+    <p class="who__addr">${location(c)}${email}</p>
+    ${co.email ? privacyNote(c) : ''}
   </div>`;
 }
 

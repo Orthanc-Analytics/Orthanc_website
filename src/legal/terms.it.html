@@ -36,5 +36,5 @@
 <p>Possiamo modificare queste condizioni. La versione in vigore è quella pubblicata in questa pagina, con la data indicata in alto.</p>
 
 <h2 id="contatti">10. Contatti</h2>
-<p>{{founders}}, {{address}}. Email: {{email}}.</p>
-{{mailNote}}
+<p>{{founders}}, {{address}}. {{#hasEmail}}Email: {{email}}.{{/hasEmail}}{{#noEmail}}Pubblicheremo qui un indirizzo email appena sarà attivo.{{/noEmail}}</p>
+{{#hasEmail}}{{mailNote}}{{/hasEmail}}

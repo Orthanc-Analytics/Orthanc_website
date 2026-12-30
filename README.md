@@ -24,7 +24,7 @@ npm run preview    # build, then serve dist/ on http://localhost:8080/
 | Any text, in either language | `src/i18n/en.json` and `src/i18n/it.json` (same keys in both; the build fails if one is missing) |
 | A sector page: promise, problem, audience, planned features, limits | `sectors.<political/corporate/security/defence>` in both language files |
 | The three modules on the home page | `home.platform.modules` in both language files |
-| Which sectors are planned (they invite an email, not a demo) | `SECTORS` in `src/components.mjs`, and `tag` in the sector's copy |
+| Which sectors are planned | `SECTORS` in `src/components.mjs`, and `tag` in the sector's copy |
 | The diagram of a sector | `src/figures.mjs` |
 | Who runs the site: founders, contact address, email | `src/config/site.json` → `company` |
 | Email provider named in the privacy policy | `src/config/site.json` → `privacy.emailProvider` |
@@ -33,6 +33,8 @@ npm run preview    # build, then serve dist/ on http://localhost:8080/
 | Legal texts | `src/legal/<page>.<lang>.html` (tokens like `{{founders}}` and `{{address}}` are filled from `site.json`; the list is in `src/pages/legal.mjs`) |
 | Page structure | `src/pages/home.mjs`, `src/pages/sector.mjs` (shared by the four sectors) and `src/pages/legal.mjs`; shared parts in `src/layout.mjs` and `src/components.mjs` |
 | Styles / behaviour | `src/assets/css/styles.css`, `src/assets/js/main.js` |
+
+**No email yet (Leo, 30 December 2026).** `company.email` is `null` because there is no working mailbox, and there is no demo to offer. While it is `null`, the site has no contact buttons, no contact section and no waiting list, and the legal pages say that contact details will follow. Set it to a mailbox that receives mail and they all come back with “Email us” / “Scrivici”; then update `dates.legalUpdated`.
 
 The street address and the email provider are optional. While they are not set, the site shows only “Rome, Italy” / “Roma” and “our email service provider”. Set `company.address` to the street address only (for example `Via Esempio 1`): the site adds the city. A business address avoids publishing a home address.
 
@@ -92,6 +94,7 @@ The sector diagrams are drawn in code (`src/figures.mjs`), carry no text and are
 
 - [ ] Decide whether to publish a street address (`company.address`) and name the email provider (`privacy.emailProvider`) in `src/config/site.json`; a lawyer should confirm the privacy policy is complete without them
 - [ ] Have a lawyer or commercialista review the privacy policy, cookie policy, terms of use and accessibility statement (written for the founders as joint controllers, before incorporation)
+- [ ] Set `company.email` as soon as a mailbox works: the GDPR (art. 13) asks for the controllers’ contact details
 - [ ] Confirm the 24-month retention period for emails and the 30-day accessibility reply target
 - [ ] Confirm the planned features of each sector (`sectors.*.modules`)
 - [ ] Replace the redrawn logo with the original vector if available (`src/assets/brand/orthanc-mark.svg`, then `npm run images`)

@@ -23,14 +23,13 @@
       "platform": "Platform"
     },
     "cta": {
-      "demo": "Request a demo",
-      "demoShort": "Demo",
       "email": "Email us",
       "emailShort": "Email"
     },
     "footer": {
       "claim": "Territorial intelligence for Europe, built on verifiable data.",
       "contactTitle": "Contact",
+      "whoTitle": "Who we are",
       "navLabel": "Footer",
       "software": "Software",
       "legal": "Legal",
@@ -137,12 +136,9 @@
       "label": "Contact",
       "title": "Talk to Orthanc.",
       "lead": "Tell us which sector you work in and what you need to see on the map.",
-      "demo": "Request a demo",
-      "demoSubject": "Orthanc demo request",
-      "demoBody": "Organisation:\nSector (political, corporate, security, defence):\nCountry and region:\nYour role:\nWhat would you like to see in the demo?\n",
-      "email": "Email us",
-      "emailSubject": "Enquiry: Orthanc Analytics",
-      "fallback": "Buttons not opening your email app? Write to {email}."
+      "mailSubject": "Enquiry: Orthanc Analytics",
+      "mailBody": "Organisation:\nSector (political, corporate, security, defence):\nCountry and region:\nYour role:\nWhat would you need to see on the map?\n",
+      "fallback": "Button not opening your email app? Write to {email}."
     }
   },
   "sector": {
@@ -252,9 +248,9 @@
         "Scenarios are calculations based on stated assumptions. They are not opinion polls or predictions."
       ],
       "contactTitle": "Talk to us about your territory.",
-      "contactLead": "Tell us your territory and your next election, and we will prepare the demo around them.",
-      "mailSubject": "Orthanc demo request: political",
-      "mailBody": "Organisation:\nCountry and region:\nYour role:\nNext election (type and date):\nWhat would you like to see in the demo?\n"
+      "contactLead": "Tell us about your territory and your next election.",
+      "mailSubject": "Orthanc enquiry: political",
+      "mailBody": "Organisation:\nCountry and region:\nYour role:\nNext election (type and date):\nWhat would you need to see on the map?\n"
     },
     "corporate": {
       "navTitle": "Corporate",
@@ -350,7 +346,7 @@
       ],
       "contactTitle": "Help us shape the first pilots.",
       "contactLead": "We are looking for companies in Italy with authorised projects to build. Tell us where your sites slow down.",
-      "mailSubject": "Orthanc demo request: corporate",
+      "mailSubject": "Orthanc enquiry: corporate",
       "mailBody": "Company:\nCountry and region:\nYour role:\nType of sites (for example solar, grid, transport):\nWhere do your projects slow down after approval?\n"
     },
     "security": {
@@ -522,7 +518,7 @@
     "privacy": {
       "navTitle": "Privacy policy",
       "title": "Privacy policy",
-      "description": "How Orthanc Analytics processes personal data on this website: hosting logs, emails you send us, and your rights under the GDPR. No analytics, no tracking."
+      "description": "How Orthanc Analytics processes personal data on this website: hosting logs and your rights under the GDPR. No analytics, no tracking."
     },
     "cookies": {
       "navTitle": "Cookie policy",

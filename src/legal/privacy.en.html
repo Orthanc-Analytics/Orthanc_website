@@ -1,21 +1,20 @@
 <h2 id="controller">1. Who we are</h2>
-<p>This website is run by {{founders}}, the founders of Orthanc Analytics, a company in formation (“we”). We are joint controllers of the personal data processed through this website, under Article 26 of Regulation (EU) 2016/679 (the GDPR). You can contact us about privacy at {{email}}. We are based in {{address}}.</p>
+<p>This website is run by {{founders}}, the founders of Orthanc Analytics, a company in formation (“we”). We are joint controllers of the personal data processed through this website, under Article 26 of Regulation (EU) 2016/679 (the GDPR). {{#hasEmail}}You can contact us about privacy at {{email}}. {{/hasEmail}}We are based in {{address}}.{{#noEmail}} This website does not have an email address or a form for contacting us yet: we will publish contact details here as soon as they are active.{{/noEmail}}</p>
 <p>As joint controllers, we have agreed between us how we share our responsibilities under the GDPR, including replying to you and handling requests to exercise your rights. You can exercise your rights with either of us. On request, we will give you the essence of our arrangement.</p>
 <p>Once Orthanc Analytics S.r.l. is incorporated, it will become the controller and we will inform you.</p>
 
 <h2 id="scope">2. What this policy covers</h2>
-<p>This policy explains how we process personal data when you visit {{siteUrl}} and when you contact us. It is provided under Articles 13 and 14 of the GDPR. It does not cover our software platforms: processing carried out for clients inside Orthanc Polis, Orthanc Solo or Orthanc Logos is governed by separate agreements (see section 8).</p>
+<p>This policy explains how we process personal data when you visit {{siteUrl}}{{#hasEmail}} and when you contact us{{/hasEmail}}. It is provided under Articles 13 and 14 of the GDPR. It does not cover our software platforms: processing carried out for clients inside Orthanc Polis, Orthanc Solo or Orthanc Logos is governed by separate agreements (see section 8).</p>
 
 <h2 id="data">3. The data we process</h2>
-<p>We receive personal data only when you write to us; our hosting provider also keeps technical logs. When you write, we receive your email address, your name if you include it, and whatever you write. Each channel is described below with its purpose, legal basis and retention period.</p>
-<h3>3.1 Demo request</h3>
+{{#noEmail}}<p>This website has no forms, accounts or address to write to, so we do not receive personal data through it. Our hosting provider keeps technical logs, described below.</p>{{/noEmail}}{{#hasEmail}}<p>We receive personal data only when you write to us; our hosting provider also keeps technical logs. When you write, we receive your email address, your name if you include it, and whatever you write. Each channel is described below with its purpose, legal basis and retention period.</p>{{/hasEmail}}
+<h3>3.1 Hosting and security logs</h3>
+<p>This website is hosted on GitHub Pages, a service of GitHub, Inc. When you visit a page, your browser sends technical data that any web server receives, such as your IP address, the page requested, the date and time, and the type of browser you use. GitHub states that it logs and stores the IP address of visitors to GitHub Pages sites for security purposes. We do not receive these logs and we do not use them to identify you. GitHub processes this data under its own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">privacy statement</a>.</p>
 <ul>
-  <li><strong>What we receive:</strong> the email you send with “Request a demo” on this site, typically with your organisation, country and region, role and what you would like to see, such as your next election or your sites.</li>
-  <li><strong>Purpose:</strong> to reply, and to arrange and run the demo you asked for.</li>
-  <li><strong>Legal basis:</strong> steps taken at your request before a possible contract (Article 6(1)(b) GDPR).</li>
-  <li><strong>Retention:</strong> up to 24 months after our last contact, unless a contract follows or the law requires us to keep the data longer.</li>
+  <li><strong>Legal basis:</strong> our legitimate interest in keeping the website available and secure (Article 6(1)(f) GDPR).</li>
+  <li><strong>Retention:</strong> for the period GitHub sets for security purposes. We do not keep copies.</li>
 </ul>
-<h3>3.2 Orthanc Logos waiting list</h3>
+{{#hasEmail}}<h3>3.2 Orthanc Logos waiting list</h3>
 <ul>
   <li><strong>What we receive:</strong> the email you send with “Join the Orthanc Logos waiting list”.</li>
   <li><strong>Purpose:</strong> only to tell you when Orthanc Logos launches. We will not use your address for any other communication or marketing.</li>
@@ -30,13 +29,7 @@
   <li><strong>Retention:</strong> up to 24 months after our last contact, unless the law requires us to keep the data longer.</li>
 </ul>
 <p>Where the law requires us to keep records, for example for tax or accounting purposes, we keep them for the period it sets (Article 6(1)(c) GDPR).</p>
-<h3>3.4 Hosting and security logs</h3>
-<p>This website is hosted on GitHub Pages, a service of GitHub, Inc. When you visit a page, your browser sends technical data that any web server receives, such as your IP address, the page requested, the date and time, and the type of browser you use. GitHub states that it logs and stores the IP address of visitors to GitHub Pages sites for security purposes. We do not receive these logs and we do not use them to identify you. GitHub processes this data under its own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">privacy statement</a>.</p>
-<ul>
-  <li><strong>Legal basis:</strong> our legitimate interest in keeping the website available and secure (Article 6(1)(f) GDPR).</li>
-  <li><strong>Retention:</strong> for the period GitHub sets for security purposes. We do not keep copies.</li>
-</ul>
-<h3>3.5 What we don’t do</h3>
+{{/hasEmail}}<h3>{{#noEmail}}3.2{{/noEmail}}{{#hasEmail}}3.4{{/hasEmail}} What we don’t do</h3>
 <ul>
   <li>We don’t use cookies or similar technologies (see the <a href="{{link:cookies}}">cookie policy</a>).</li>
   <li>We don’t use analytics, advertising or tracking tools, and we don’t build visitor profiles.</li>
@@ -47,21 +40,21 @@
 <h2 id="recipients">4. Who receives the data</h2>
 <p>Only we handle your data, and only as far as necessary. It is also processed by:</p>
 <ul>
-  <li>GitHub, Inc., which hosts this website and logs visitors’ IP addresses for security purposes (section 3.4);</li>
-  <li>our email service provider{{emailProvider}}, which stores the messages you send us and our replies;</li>
-  <li>professional advisers or public authorities, where the law requires it.</li>
+  <li>GitHub, Inc., which hosts this website and logs visitors’ IP addresses for security purposes (section 3.1);</li>
+{{#hasEmail}}  <li>our email service provider{{emailProvider}}, which stores the messages you send us and our replies;</li>
+{{/hasEmail}}  <li>professional advisers or public authorities, where the law requires it.</li>
 </ul>
 
 <h2 id="transfers">5. Transfers outside the EU</h2>
-<p>GitHub, Inc. is based in the United States. GitHub states that it complies with the EU–U.S. Data Privacy Framework, which the European Commission has recognised as providing an adequate level of protection for certified companies. Where our email service provider or any other provider transfers data outside the European Economic Area, we rely on an adequacy decision or on the standard contractual clauses approved by the European Commission.</p>
+<p>GitHub, Inc. is based in the United States. GitHub states that it complies with the EU–U.S. Data Privacy Framework, which the European Commission has recognised as providing an adequate level of protection for certified companies. Where {{#hasEmail}}our email service provider or {{/hasEmail}}any other provider transfers data outside the European Economic Area, we rely on an adequacy decision or on the standard contractual clauses approved by the European Commission.</p>
 
 <h2 id="rights">6. Your rights</h2>
 <p>Under Articles 15 to 22 of the GDPR you have the right to access your data, to have it corrected or erased, to restrict or object to its processing, and to data portability where it applies. Where we rely on legitimate interest, you can object at any time on grounds relating to your particular situation. Where we rely on your consent, you can withdraw it at any time.</p>
-<p>To exercise your rights, write to {{email}}. We will reply within one month, which the GDPR allows us to extend by two further months for complex requests.</p>
+{{#hasEmail}}<p>To exercise your rights, write to {{email}}. We will reply within one month, which the GDPR allows us to extend by two further months for complex requests.</p>{{/hasEmail}}{{#noEmail}}<p>The only data processed when you visit this website is in the technical logs kept by GitHub, which we do not receive (section 3.1): for that data you can contact GitHub, as its privacy statement explains. Contact details for exercising your rights with us will be published here as soon as they are active.</p>{{/noEmail}}
 <p>You also have the right to lodge a complaint with a supervisory authority. In Italy this is the Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" rel="noopener">www.garanteprivacy.it</a>). You can also contact the authority in the EU country where you live or work.</p>
 
 <h2 id="sensitive">7. Sensitive data</h2>
-<p>Information revealing political opinions is a special category of personal data under Article 9 of the GDPR. Please don’t send us this kind of information about yourself or other people, through this website or by email, unless it is strictly necessary. If you do send it, we will use it only to handle your request and will delete anything that isn’t needed.</p>
+<p>Information revealing political opinions is a special category of personal data under Article 9 of the GDPR. {{#noEmail}}This website does not ask for it or receive it.{{/noEmail}}{{#hasEmail}}Please don’t send us this kind of information about yourself or other people, through this website or by email, unless it is strictly necessary. If you do send it, we will use it only to handle your request and will delete anything that isn’t needed.{{/hasEmail}}</p>
 
 <h2 id="products">8. Our products</h2>
 <p>Orthanc Polis analyses territories using public, aggregate data such as election results by municipality and official statistics; when a client adds its own data, for example about its sites or suppliers, that data is handled under our agreement with the client. Its territorial analysis does not use voter-level personal data. When we process personal data on behalf of a client, for example the user accounts of the client’s team, we act as a processor under a data-processing agreement in line with Article 28 of the GDPR. In those cases the client’s own privacy notice applies.</p>
@@ -70,4 +63,4 @@
 <p>We may update this policy, for example if we change how the website works. The date at the top of this page shows the version in force. If we ever introduce cookies or analytics that require your consent, we will ask for it before using them.</p>
 
 <h2 id="contact">10. Contact</h2>
-<p>{{founders}}, {{address}}. Email: {{email}}.</p>
+<p>{{founders}}, {{address}}. {{#hasEmail}}Email: {{email}}.{{/hasEmail}}{{#noEmail}}We will publish an email address here as soon as it is active.{{/noEmail}}</p>

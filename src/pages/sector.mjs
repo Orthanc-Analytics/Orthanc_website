@@ -6,7 +6,8 @@ export default function sector(c) {
   const { id, later } = sectorOf(c);
   const s = k => c.t(`sectors.${id}.${k}`);
   const u = k => c.t(`sector.${k}`);
-  const ctaText = c.t(`common.cta.${later ? 'email' : 'demo'}`);
+  const { email } = c.site.company;
+  const ctaText = c.t('common.cta.email');
 
   const hero = `<section class="hero hero--sub hero--sector" aria-labelledby="hero-title">
     <div class="wrap hero__grid">
@@ -15,7 +16,7 @@ export default function sector(c) {
         <p class="eyebrow mono">${s('tag')}</p>
         <h1 class="h1" id="hero-title">${s('promise')}</h1>
         <p class="lead hero__lead">${s('lead')}</p>
-        <div class="actions">${btn('#contact', ctaText)}</div>
+        ${email ? `<div class="actions">${btn('#contact', ctaText)}</div>` : ''}
       </div>
       <div class="hero__visual">${sectorFigure(c, id)}</div>
     </div>
@@ -73,7 +74,7 @@ export default function sector(c) {
 
   const contact = contactBand(c, {
     idx: '05', label: u('contact'), title: s('contactTitle'), lead: s('contactLead'),
-    primary: { href: mailto(c.site.company.email, s('mailSubject'), s('mailBody')), text: ctaText },
+    primary: { href: mailto(email, s('mailSubject'), s('mailBody')), text: ctaText },
   });
 
   const others = `<nav class="sec sec--others" aria-labelledby="others-title">

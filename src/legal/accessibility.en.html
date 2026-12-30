@@ -20,13 +20,13 @@
 
 <h2 id="limitations">5. Known limitations</h2>
 <ul>
-  <li>The email buttons on this site open your email application. If none is set up on your device, use the email address shown next to them instead.</li>
-  <li>External pages linked from this website are outside our control and may not meet the same standard.</li>
+{{#hasEmail}}  <li>The email buttons on this site open your email application. If none is set up on your device, use the email address shown next to them instead.</li>
+{{/hasEmail}}  <li>External pages linked from this website are outside our control and may not meet the same standard.</li>
 </ul>
 
 <h2 id="feedback">6. Feedback and contact</h2>
-<p>If you find a barrier on this website, or need information in a different format, write to {{email}} and tell us the page address and the problem you found. We aim to reply within 30 days.</p>
-{{mailNote}}
+{{#noEmail}}<p>This website does not have an email address for feedback yet. We will publish it here as soon as it is active.</p>{{/noEmail}}{{#hasEmail}}<p>If you find a barrier on this website, or need information in a different format, write to {{email}} and tell us the page address and the problem you found. We aim to reply within 30 days.</p>
+{{mailNote}}{{/hasEmail}}
 
 <h2 id="date">7. Date of this statement</h2>
 <p>This statement was prepared on {{updated}} and will be reviewed whenever the website changes significantly.</p>

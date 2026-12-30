@@ -20,9 +20,11 @@ function langSwitch(c, where) {
 
 function header(c) {
   const sector = sectorOf(c);
-  // Sector pages have their own contact band; the planned sectors invite an email instead of a demo.
+  // Sector pages have their own contact band. No button while company.email is not set.
   const contact = sector ? '#contact' : section(c, 'contact');
-  const cta = sector?.later ? 'email' : 'demo';
+  const cta = c.site.company.email
+    ? `<a class="btn btn--sm hdr__cta" href="${contact}"><span class="hdr__cta-long">${c.t('common.cta.email')}</span><span class="hdr__cta-short">${c.t('common.cta.emailShort')}</span></a>`
+    : '';
   return `<header class="hdr" data-hdr>
   <div class="hdr__in wrap">
     <a class="hdr__brand" href="${c.href('home')}"><span aria-hidden="true">${lockup(c)}</span><span class="sr">${c.t('common.homeLabel')}</span></a>
@@ -33,7 +35,7 @@ function header(c) {
       </ul>
       ${langSwitch(c, 'nav')}
     </nav>
-    <a class="btn btn--sm hdr__cta" href="${contact}"><span class="hdr__cta-long">${c.t(`common.cta.${cta}`)}</span><span class="hdr__cta-short">${c.t(`common.cta.${cta}Short`)}</span></a>
+    ${cta}
     <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" data-label-open="${c.attr(c.t('common.nav.menu'))}" data-label-close="${c.attr(c.t('common.nav.close'))}">
       <span class="menu-btn__bars" aria-hidden="true"></span><span class="menu-btn__label">${c.t('common.nav.menu')}</span>
     </button>
@@ -61,7 +63,7 @@ function footer(c) {
         ${social.length ? `<ul class="ftr__social">${social.map(([k, v]) => `<li><a href="${c.esc(v)}" rel="noopener">${c.t(`common.social.${k}`)}</a></li>`).join('')}</ul>` : ''}
       </div>
       <div class="ftr__contact">
-        <h2 class="ftr__h mono">${f('contactTitle')}</h2>
+        <h2 class="ftr__h mono">${f(c.site.company.email ? 'contactTitle' : 'whoTitle')}</h2>
         ${operatorBlock(c)}
       </div>
       <nav class="ftr__nav" aria-label="${c.attr(f('navLabel'))}">
@@ -100,9 +102,11 @@ export function organizationLd(c) {
     name: c.site.brandName,
     url: `${c.site.siteUrl}/`,
     logo: `${c.site.siteUrl}/assets/brand/orthanc-logo-512.png`,
-    email: co.email,
-    contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', email: co.email, availableLanguage: ['en', 'it'] }],
   };
+  if (co.email) {
+    org.email = co.email;
+    org.contactPoint = [{ '@type': 'ContactPoint', contactType: 'sales', email: co.email, availableLanguage: ['en', 'it'] }];
+  }
   const founders = co.founders.filter(Boolean);
   if (founders.length) org.founder = founders.map(name => ({ '@type': 'Person', name }));
   const sameAs = Object.values(c.site.social).filter(Boolean);

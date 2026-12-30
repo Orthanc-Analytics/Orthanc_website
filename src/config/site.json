@@ -1,12 +1,12 @@
 {
-  "_help": "Who runs the site, and how to reach them. Shown in the footer of every page and in the privacy policy and terms. The street address and the email provider are optional: while they are null, the site shows only the city and says \"our email service provider\". See README.md.",
+  "_help": "Who runs the site, and how to reach them. Shown in the footer of every page and in the privacy policy and terms. All three contact details are optional. While email is null, the site has no contact buttons, no contact section and no waiting list, and the legal pages say that there is no contact address yet; set a mailbox that works to bring them back. While the street address and the email provider are null, the site shows only the city and says \"our email service provider\". See README.md.",
   "siteUrl": "https://orthancanalytics.com",
   "brandName": "Orthanc Analytics",
   "company": {
     "_help": "Stage 1, before incorporation: the founders run the site and are joint data controllers. Do not add 'S.r.l.', a VAT number or a registered office until the company exists: after incorporation, use the footer template kept as an HTML comment in src/layout.mjs and update the privacy policy and terms (README → Stage 2).",
     "founders": ["Leonardo Cristofani", "Giulio Presaghi"],
     "address": null,
-    "email": "contact@orthanc-analytics.com"
+    "email": null
   },
   "social": {
     "linkedin": null,
@@ -16,6 +16,6 @@
     "emailProvider": null
   },
   "dates": {
-    "legalUpdated": "2026-12-27"
+    "legalUpdated": "2026-12-30"
   }
 }

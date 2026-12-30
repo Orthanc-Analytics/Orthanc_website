@@ -52,7 +52,7 @@ const MOVED = [
   { slug: { en: 'polis.html', it: 'polis.html' }, hash: 'polis' },
   { slug: { en: 'investors.html', it: 'investitori.html' }, hash: '' },
   { slug: { en: 'company.html', it: 'azienda.html' }, hash: 'sectors' },
-  { slug: { en: 'contact.html', it: 'contatti.html' }, hash: 'contact' },
+  { slug: { en: 'contact.html', it: 'contatti.html' }, hash: site.company.email ? 'contact' : '' },
 ];
 
 // ---------------------------------------------------------------- checks
@@ -75,7 +75,6 @@ for (const a of LANGS) for (const b of LANGS) {
 const founders = site.company.founders ?? [];
 if (!founders.length) errors.push('company.founders is empty: the site must say who runs it');
 founders.forEach((n, i) => { if (!n) warnings.push(`company.founders[${i}] is not set: shown as a placeholder on the site`); });
-if (!site.company.email) errors.push('company.email is not set');
 
 // ---------------------------------------------------------------- assets
 

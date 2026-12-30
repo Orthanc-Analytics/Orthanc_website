@@ -40,7 +40,7 @@ Calm, precise, evidence-first. The site should feel "calm, clear, almost inevita
 2. **Every number shows its source and date.** No number without a caption.
 3. **Say what is not live.** "In development", "planned", "projected" are features, not weaknesses. Every sector page has a "What it will not do" section.
 4. **No hype.** Avoid "revolutionary", "unprecedented", "cutting-edge", "AI-powered" as a selling point, "#1", "most accurate".
-5. **Descriptive links.** Never "Learn more" / "Scopri di più". Write where the link goes: "Request a demo", "Join the Orthanc Logos waiting list".
+5. **Descriptive links.** Never "Learn more" / "Scopri di più". Write where the link goes: "Email us", "Join the Orthanc Logos waiting list".
 6. **Always "Orthanc Polis"**, never "Polis" alone in headings or first mentions: "Orthanc" is also an open-source medical-imaging server and "Polis" (Pol.is) a deliberation tool. The same goes for Orthanc Solo and Orthanc Logos. 
 7. **Italian: "tu"** for the reader, consistently. Typographic apostrophes (’) and Italian quotes («»).
 

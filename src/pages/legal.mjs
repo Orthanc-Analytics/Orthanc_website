@@ -11,6 +11,7 @@ const LEGAL_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 
 //   {{emailProvider}}            " (Name)" after "our email service provider", or nothing when it is not set
 //   {{email}}                    mailto link
 //   {{mailNote}}                 short privacy note, placed after an email address (not in the privacy policy)
+//   {{#hasEmail}}…{{/hasEmail}}, {{#noEmail}}…{{/noEmail}}   text kept only while company.email is / is not set
 //   {{link:<page>}}              relative link to another page, same language
 //   {{siteUrl}} {{updated}}
 export default function legal(c) {
@@ -26,7 +27,9 @@ export default function legal(c) {
     siteUrl: c.esc(c.site.siteUrl),
     updated: fmtDate(c, c.site.dates.legalUpdated),
   };
+  const keep = { hasEmail: Boolean(co.email), noEmail: !co.email };
   html = html
+    .replace(/\{\{#(hasEmail|noEmail)\}\}([\s\S]*?)\{\{\/\1\}\}/g, (_, k, text) => (keep[k] ? text : ''))
     .replace(/\{\{link:(\w+)\}\}/g, (_, id) => c.href(id))
     .replace(/\{\{(\w+)\}\}/g, (m, k) => {
       if (!(k in tokens)) throw new Error(`Unknown token ${m} in ${name}.${c.lang}.html`);

@@ -23,14 +23,13 @@
       "platform": "Piattaforma"
     },
     "cta": {
-      "demo": "Richiedi una demo",
-      "demoShort": "Demo",
       "email": "Scrivici",
       "emailShort": "Scrivici"
     },
     "footer": {
       "claim": "Intelligence territoriale per l’Europa, fondata su dati verificabili.",
       "contactTitle": "Contatti",
+      "whoTitle": "Chi siamo",
       "navLabel": "Piè di pagina",
       "software": "Software",
       "legal": "Note legali",
@@ -137,12 +136,9 @@
       "label": "Contatti",
       "title": "Parla con Orthanc.",
       "lead": "Raccontaci in quale settore lavori e che cosa vorresti vedere sulla mappa.",
-      "demo": "Richiedi una demo",
-      "demoSubject": "Richiesta demo Orthanc",
-      "demoBody": "Organizzazione:\nSettore (politica, aziende, sicurezza, difesa):\nPaese e regione:\nRuolo:\nCosa vorresti vedere nella demo?\n",
-      "email": "Scrivici",
-      "emailSubject": "Richiesta: Orthanc Analytics",
-      "fallback": "I pulsanti non aprono la tua app di posta? Scrivi a {email}."
+      "mailSubject": "Richiesta: Orthanc Analytics",
+      "mailBody": "Organizzazione:\nSettore (politica, aziende, sicurezza, difesa):\nPaese e regione:\nRuolo:\nChe cosa vorresti vedere sulla mappa?\n",
+      "fallback": "Il pulsante non apre la tua app di posta? Scrivi a {email}."
     }
   },
   "sector": {
@@ -252,9 +248,9 @@
         "Gli scenari sono calcoli basati su ipotesi dichiarate. Non sono sondaggi né previsioni."
       ],
       "contactTitle": "Parliamo del tuo territorio.",
-      "contactLead": "Raccontaci il tuo territorio e la tua prossima elezione: prepareremo la demo su misura.",
-      "mailSubject": "Richiesta demo Orthanc: politica",
-      "mailBody": "Organizzazione:\nPaese e regione:\nRuolo:\nProssima elezione (tipo e data):\nCosa vorresti vedere nella demo?\n"
+      "contactLead": "Raccontaci il tuo territorio e la tua prossima elezione.",
+      "mailSubject": "Richiesta Orthanc: politica",
+      "mailBody": "Organizzazione:\nPaese e regione:\nRuolo:\nProssima elezione (tipo e data):\nChe cosa vorresti vedere sulla mappa?\n"
     },
     "corporate": {
       "navTitle": "Aziende",
@@ -350,7 +346,7 @@
       ],
       "contactTitle": "Aiutaci a definire i primi progetti pilota.",
       "contactLead": "Cerchiamo aziende in Italia con progetti autorizzati da costruire. Raccontaci dove rallentano i tuoi siti.",
-      "mailSubject": "Richiesta demo Orthanc: aziende",
+      "mailSubject": "Richiesta Orthanc: aziende",
       "mailBody": "Azienda:\nPaese e regione:\nRuolo:\nTipo di siti (per esempio solare, reti, trasporti):\nDove rallentano i tuoi progetti dopo il via libera?\n"
     },
     "security": {
@@ -522,7 +518,7 @@
     "privacy": {
       "navTitle": "Informativa privacy",
       "title": "Informativa privacy",
-      "description": "Come Orthanc Analytics tratta i dati personali su questo sito: log di hosting, email che ci invii e i tuoi diritti secondo il GDPR. Nessuna analisi, nessun tracciamento."
+      "description": "Come Orthanc Analytics tratta i dati personali su questo sito: log di hosting e i tuoi diritti secondo il GDPR. Nessuna analisi, nessun tracciamento."
     },
     "cookies": {
       "navTitle": "Informativa sui cookie",

@@ -209,8 +209,8 @@
             "body": "Coalitions and national seat totals under the electoral law in force since October 2026 and under the previous one."
           },
           {
-            "title": "Polls and media",
-            "body": "Published polls and regional news side by side, with AI summaries linked to the original articles."
+            "title": "Polls and regional news",
+            "body": "Published polls side by side. Regional news will come only from licensed sources, with AI summaries linked to the original articles."
           }
         ],
         "logos": [
@@ -257,25 +257,25 @@
       "name": "Corporate",
       "tag": "In development · Current focus",
       "promise": "Approved is not built.",
-      "summary": "Conditions, deadlines, costs and contractors for every site, for energy, utilities and infrastructure.",
-      "metaTitle": "Corporate: from approval to a working site",
-      "description": "Permit conditions, deadlines, costs and contractors for every site on one map. In development for energy, multi-utilities, infrastructure, data centres and ports.",
-      "lead": "After a project is approved, conditions, deadlines, costs and contractors still have to come together. We are building Orthanc to keep them on one map, with one aim: fewer delays before the site is working.",
-      "figAlt": "Diagram of a site schedule: work phases between approval and a working site, with one deadline marked as at risk.",
-      "figCaption": "From approval (left) to a working site (right). The ring marks a deadline at risk.",
+      "summary": "Deadlines, costs, contractors and inspections for every site, from planning to daily running, for energy, utilities and infrastructure.",
+      "metaTitle": "Corporate: choose, build and run every site",
+      "description": "Possible sites, permits, deadlines, costs and inspections on one map, before and after opening. In development for energy, utilities, infrastructure and ports.",
+      "lead": "After a project is approved, conditions, deadlines, costs and contractors still have to come together. Once the site opens, it has to be kept running. We are building Orthanc to follow each site on one map, from the choice of location to daily running.",
+      "figAlt": "Diagram of a site over time: work phases between approval and opening, with one deadline marked as at risk, then regular checks after opening.",
+      "figCaption": "From approval (left line) to opening (right line), then regular checks while the site runs. The ring marks a deadline at risk.",
       "problemTitle": "The permit is only the start.",
-      "problemBody": "Approvals come with conditions and expiry dates. Contractors, costs and deadlines are followed in separate files, site by site, so a missed step can surface late.",
+      "problemBody": "Approvals come with conditions and expiry dates. Contractors, costs and deadlines are followed in separate files, site by site, so a missed step can surface late. After opening, maintenance, inspections and permit expiry dates still have to be followed.",
       "fact": {
         "value": "10.78 GW",
         "body": "of solar in Italy was ready to build but not yet built on 31 October 2026, across 234 projects.",
         "source": "pv magazine Italia, 16 November 2026",
         "url": "https://www.pv-magazine.it/2026/11/16/al-31-ottobre-risultano-234-progetti-fotovoltaici-ready-to-build-per-1078-gw/"
       },
-      "whoTitle": "Companies with many sites to deliver.",
+      "whoTitle": "Companies with many sites to build and run.",
       "who": [
         {
           "title": "Renewables and batteries",
-          "body": "Developers with authorised solar, wind or storage projects waiting for construction."
+          "body": "Companies that develop, build or run solar, wind or storage sites."
         },
         {
           "title": "Multi-utilities",
@@ -287,7 +287,7 @@
         },
         {
           "title": "Data centres",
-          "body": "Companies building new sites that depend on permits, grid connections and many contractors."
+          "body": "Companies building and running sites that depend on permits, grid connections and many contractors."
         },
         {
           "title": "Ports and logistics hubs",
@@ -298,23 +298,35 @@
           "body": "Developers of new plants, with long permitting and construction phases."
         }
       ],
-      "buildTitle": "Every site, from permit to opening.",
+      "buildTitle": "Every site: choose it, build it, run it.",
       "modules": {
         "polis": [
           {
-            "title": "Map of sites, networks and assets",
-            "body": "Every authorised site with its status, deadlines and owner."
+            "title": "Map of all your sites",
+            "body": "Every site with its stage, deadlines and person responsible, whether it is planned, being built or running."
           },
           {
-            "title": "Territorial and permitting risk",
-            "body": "Landslide and flood risk, documented local opposition and earlier permits in the area."
+            "title": "Site comparison",
+            "body": "Possible sites ranked by slope, roads, sunlight and flood, landslide and earthquake risk. You set the weights and can see the formula."
           },
           {
-            "title": "Appeals and decisions",
-            "body": "Court rulings and administrative decisions on similar projects nearby."
+            "title": "Earlier permits and appeals",
+            "body": "Similar projects in the public records: how long they took and why they were challenged, where the authorities publish it."
+          },
+          {
+            "title": "Hazard and weather watch",
+            "body": "A warning when bad weather or flooding threatens a running site."
           }
         ],
         "logos": [
+          {
+            "title": "Which site needs attention first",
+            "body": "One ranked list of all your sites, being built or running, based on late deadlines, extra costs, incidents and alerts."
+          },
+          {
+            "title": "Cost of delay",
+            "body": "What each late day costs, calculated from your own revenue, penalties and finance costs."
+          },
           {
             "title": "Budget and actual costs",
             "body": "Costs imported from Excel or CSV files and compared with the budget, site by site."
@@ -327,20 +339,24 @@
         "solo": [
           {
             "title": "Deadlines from your schedule",
-            "body": "Reads the dates in your own construction schedule, for example from Primavera or Microsoft Project, and flags the ones at risk."
+            "body": "Reads the dates in your own construction schedule, for example from Primavera or Microsoft Project, flags the ones at risk and says why."
           },
           {
             "title": "Conditions, teams and contractors",
             "body": "Permit conditions and tasks for all sites in one calendar, each with a person responsible."
           },
           {
-            "title": "Inspections",
-            "body": "Field teams record problems on site, and the map is updated."
+            "title": "Inspections and incidents",
+            "body": "Field teams record each problem with a photo, a place, a person responsible and a deadline, during the works and after opening."
+          },
+          {
+            "title": "Recurring obligations",
+            "body": "Maintenance, inspections, environmental limits and permit expiry dates, for as long as the site runs."
           }
         ]
       },
       "limits": [
-        "It does not build or replace your construction schedule. It reads the one you already have.",
+        "It does not build or replace your construction schedule, and it does not predict an end date. It reads the schedule you already have.",
         "It does not show how much capacity is free on the power grid.",
         "It does not guarantee a permit or an opening date. We will measure results with the first pilots."
       ],

@@ -209,8 +209,8 @@
             "body": "Coalizioni e seggi nazionali con la legge elettorale in vigore da ottobre 2026 e con la precedente."
           },
           {
-            "title": "Sondaggi e media",
-            "body": "Sondaggi pubblicati e notizie regionali fianco a fianco, con sintesi dell’IA collegate agli articoli originali."
+            "title": "Sondaggi e notizie regionali",
+            "body": "Sondaggi pubblicati fianco a fianco. Le notizie regionali arriveranno solo da fonti con licenza, con sintesi dell’IA collegate agli articoli originali."
           }
         ],
         "logos": [
@@ -257,25 +257,25 @@
       "name": "Aziende",
       "tag": "In sviluppo · Priorità attuale",
       "promise": "Approvato non vuol dire costruito.",
-      "summary": "Prescrizioni, scadenze, costi e appaltatori di ogni sito, per energia, multiutility e infrastrutture.",
-      "metaTitle": "Aziende: dal via libera al sito in funzione",
-      "description": "Prescrizioni, scadenze, costi e appaltatori di ogni sito su una sola mappa. In sviluppo per energia, multiutility, infrastrutture, data center e porti.",
-      "lead": "Dopo il via libera restano da far combaciare prescrizioni, scadenze, costi e appaltatori. Stiamo costruendo Orthanc per tenerli su una sola mappa, con un obiettivo: meno ritardi prima che il sito entri in funzione.",
-      "figAlt": "Schema del cronoprogramma di un sito: le fasi di lavoro tra il via libera e l’entrata in funzione, con una scadenza segnalata a rischio.",
-      "figCaption": "Dal via libera (a sinistra) al sito in funzione (a destra). Il cerchio segnala una scadenza a rischio.",
+      "summary": "Scadenze, costi, appaltatori e ispezioni di ogni sito, dalla progettazione alla gestione quotidiana, per energia, multiutility e infrastrutture.",
+      "metaTitle": "Aziende: scegliere, costruire e gestire ogni sito",
+      "description": "Possibili siti, permessi, scadenze, costi e ispezioni su una sola mappa, prima e dopo l’apertura. In sviluppo per energia, multiutility, infrastrutture e porti.",
+      "lead": "Dopo il via libera restano da far combaciare prescrizioni, scadenze, costi e appaltatori. Quando il sito apre, bisogna farlo funzionare ogni giorno. Stiamo costruendo Orthanc per seguire ogni sito su una sola mappa, dalla scelta del luogo alla gestione quotidiana.",
+      "figAlt": "Schema di un sito nel tempo: le fasi di lavoro tra il via libera e l’apertura, con una scadenza segnalata a rischio, poi i controlli periodici dopo l’apertura.",
+      "figCaption": "Dal via libera (linea a sinistra) all’apertura (linea a destra), poi i controlli periodici mentre il sito è in funzione. Il cerchio segnala una scadenza a rischio.",
       "problemTitle": "Il permesso è solo l’inizio.",
-      "problemBody": "Le autorizzazioni arrivano con prescrizioni e date di scadenza. Appaltatori, costi e scadenze si seguono in file separati, sito per sito, e un passaggio saltato può emergere tardi.",
+      "problemBody": "Le autorizzazioni arrivano con prescrizioni e date di scadenza. Appaltatori, costi e scadenze si seguono in file separati, sito per sito, e un passaggio saltato può emergere tardi. Dopo l’apertura restano da seguire manutenzioni, ispezioni e scadenze dei permessi.",
       "fact": {
         "value": "10,78 GW",
         "body": "di solare in Italia erano pronti da costruire ma non ancora costruiti al 31 ottobre 2026, in 234 progetti.",
         "source": "pv magazine Italia, 16 novembre 2026",
         "url": "https://www.pv-magazine.it/2026/11/16/al-31-ottobre-risultano-234-progetti-fotovoltaici-ready-to-build-per-1078-gw/"
       },
-      "whoTitle": "Aziende con molti siti da realizzare.",
+      "whoTitle": "Aziende con molti siti da costruire e gestire.",
       "who": [
         {
           "title": "Rinnovabili e batterie",
-          "body": "Sviluppatori con progetti solari, eolici o di accumulo autorizzati e in attesa del cantiere."
+          "body": "Aziende che sviluppano, costruiscono o gestiscono impianti solari, eolici o di accumulo."
         },
         {
           "title": "Multiutility",
@@ -287,7 +287,7 @@
         },
         {
           "title": "Data center",
-          "body": "Aziende che costruiscono nuovi siti, legati a permessi, allacci alla rete e molti appaltatori."
+          "body": "Aziende che costruiscono e gestiscono siti legati a permessi, allacci alla rete e molti appaltatori."
         },
         {
           "title": "Porti e hub logistici",
@@ -298,23 +298,35 @@
           "body": "Sviluppatori di nuovi impianti, con fasi lunghe di autorizzazione e costruzione."
         }
       ],
-      "buildTitle": "Ogni sito, dal permesso all’apertura.",
+      "buildTitle": "Ogni sito: sceglierlo, costruirlo, gestirlo.",
       "modules": {
         "polis": [
           {
-            "title": "Mappa di siti, reti e asset",
-            "body": "Ogni sito autorizzato con stato, scadenze e responsabile."
+            "title": "Mappa di tutti i tuoi siti",
+            "body": "Ogni sito con fase, scadenze e responsabile, che sia in progetto, in costruzione o in funzione."
           },
           {
-            "title": "Rischio territoriale e autorizzativo",
-            "body": "Rischio frane e alluvioni, opposizione locale documentata e autorizzazioni precedenti nella zona."
+            "title": "Confronto tra siti",
+            "body": "I possibili siti ordinati per pendenza, strade, sole e rischio di alluvioni, frane e terremoti. I pesi li decidi tu e la formula è visibile."
           },
           {
-            "title": "Ricorsi e decisioni",
-            "body": "Sentenze e decisioni amministrative su progetti simili nelle vicinanze."
+            "title": "Permessi e ricorsi precedenti",
+            "body": "Progetti simili nei registri pubblici: quanto tempo hanno richiesto e perché sono stati contestati, dove gli enti lo pubblicano."
+          },
+          {
+            "title": "Allerta pericoli e meteo",
+            "body": "Un avviso quando il maltempo o un’alluvione minaccia un sito in funzione."
           }
         ],
         "logos": [
+          {
+            "title": "Quale sito ha bisogno di attenzione prima",
+            "body": "Un’unica classifica di tutti i tuoi siti, in costruzione o in funzione, in base a ritardi, costi extra, incidenti e avvisi."
+          },
+          {
+            "title": "Costo del ritardo",
+            "body": "Quanto costa ogni giorno di ritardo, calcolato dai tuoi ricavi, dalle penali e dai costi finanziari."
+          },
           {
             "title": "Budget e costi effettivi",
             "body": "Costi importati da file Excel o CSV e confrontati con il budget, sito per sito."
@@ -327,20 +339,24 @@
         "solo": [
           {
             "title": "Scadenze dal tuo cronoprogramma",
-            "body": "Legge le date del tuo cronoprogramma, per esempio da Primavera o Microsoft Project, e segnala quelle a rischio."
+            "body": "Legge le date del tuo cronoprogramma, per esempio da Primavera o Microsoft Project, segnala quelle a rischio e spiega perché."
           },
           {
             "title": "Prescrizioni, squadre e appaltatori",
             "body": "Prescrizioni e attività di tutti i siti in un unico calendario, ognuna con un responsabile."
           },
           {
-            "title": "Ispezioni",
-            "body": "Le squadre registrano i problemi sul posto e la mappa si aggiorna."
+            "title": "Ispezioni e incidenti",
+            "body": "Le squadre registrano ogni problema con foto, luogo, responsabile e scadenza, durante i lavori e dopo l’apertura."
+          },
+          {
+            "title": "Obblighi ricorrenti",
+            "body": "Manutenzioni, ispezioni, limiti ambientali e scadenze dei permessi, per tutta la vita del sito."
           }
         ]
       },
       "limits": [
-        "Non crea e non sostituisce il tuo cronoprogramma. Legge quello che hai già.",
+        "Non crea e non sostituisce il tuo cronoprogramma, e non prevede una data di fine lavori. Legge il cronoprogramma che hai già.",
         "Non mostra quanta capacità è libera sulla rete elettrica.",
         "Non garantisce un’autorizzazione né una data di apertura. Misureremo i risultati con i primi progetti pilota."
       ],

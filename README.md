@@ -41,7 +41,7 @@ The street address and the email provider are optional. While they are not set, 
 ## Keeping the site current
 
 - **Status.** The product is in development: nothing on the site is described as live, and no client, result or time saved is claimed. Security and defence are shown as planned from 2028. Change a `tag` only when the status really changes.
-- **Features.** The sector pages list planned features. Leave out anything the product review marked as unrealistic or not a fit, until it is decided. Never claim that Orthanc builds or predicts construction schedules, or shows free grid capacity.
+- **Features.** The sector pages list planned features. The political and corporate pages follow the feature lists approved on 2 January 2027; the corporate offer covers a site’s whole life (choose, build, run). Leave out anything those lists mark as later, drones and sensors, and anything the security and defence review marked as unrealistic or not a fit. News needs a licensed source. Never claim that Orthanc builds or predicts construction schedules, or shows free grid capacity.
 - **What stays off the site.** Investment terms, valuation, revenue plans, market size and prices.
 - **Figures.** Each sector page can show one figure with its source and link (`sectors.<id>.fact`; `null` when there is none). The number of municipalities (7,906) comes from the Orthanc Polis repository (Electio ingest report). Check them when the source is updated.
 - **Legal.** If you change how the site works (forms, analytics, embeds, a new host), update the privacy and cookie policies and `dates.legalUpdated` first.

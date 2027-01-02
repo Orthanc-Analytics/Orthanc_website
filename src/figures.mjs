@@ -4,14 +4,15 @@ import { italyMap } from './components.mjs';
 
 const svg = body => `<svg class="fig-svg" viewBox="0 0 480 300" aria-hidden="true" focusable="false">${body}</svg>`;
 
-// Corporate: phases of a site between approval and opening, with one deadline at risk.
+// Corporate: phases of a site between approval and opening, with one deadline at risk, then regular checks while it runs.
 function schedule() {
-  const rows = [[60, 96], [104, 120], [140, 150], [236, 104], [300, 120]];
+  const rows = [[50, 78], [86, 96], [116, 112], [190, 84], [238, 82]];
   const bars = rows.map(([x, w], i) => {
     const y = 58 + i * 42;
-    return `<path class="f-line" d="M60 ${y + 6}H420"/><rect class="${i === 2 ? 'f-on' : 'f-mid'}" x="${x}" y="${y}" width="${w}" height="12"/>`;
+    return `<path class="f-line" d="M50 ${y + 6}H320"/><rect class="${i === 2 ? 'f-on' : 'f-mid'}" x="${x}" y="${y}" width="${w}" height="12"/>`;
   }).join('');
-  return svg(`<path class="f-edge" d="M60 34V262M420 34V262"/>${bars}<circle class="f-ring" cx="290" cy="148" r="15"/><circle class="f-on" cx="290" cy="148" r="4"/>`);
+  const checks = [346, 376, 406, 436].map(x => `<circle class="f-node" cx="${x}" cy="148" r="5"/>`).join('');
+  return svg(`<path class="f-edge" d="M50 34V262M320 34V262"/>${bars}<circle class="f-ring" cx="228" cy="148" r="15"/><circle class="f-on" cx="228" cy="148" r="4"/><path class="f-line2" d="M320 148H456"/>${checks}`);
 }
 
 // Security: incidents along a timeline, verified (filled) or not yet (hollow).
